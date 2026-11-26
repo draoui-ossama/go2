@@ -1,0 +1,71 @@
+[0.015s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/unitree_go2_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description
+[0.026s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.026s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.026s]   CMake.
+[0.026s] 
+[0.026s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.027s]   to tell CMake that the project requires at least <min> but has been updated
+[0.027s]   to work with policies introduced by <max> or earlier.
+[0.027s] 
+[0.027s] [0m
+[0.102s] -- The C compiler identification is GNU 15.2.0
+[0.219s] -- The CXX compiler identification is GNU 15.2.0
+[0.236s] -- Detecting C compiler ABI info
+[0.407s] -- Detecting C compiler ABI info - done
+[0.446s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.447s] -- Detecting C compile features
+[0.448s] -- Detecting C compile features - done
+[0.476s] -- Detecting CXX compiler ABI info
+[0.683s] -- Detecting CXX compiler ABI info - done
+[0.725s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.725s] -- Detecting CXX compile features
+[0.727s] -- Detecting CXX compile features - done
+[0.755s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[1.243s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.453s] -- Configuring done (1.4s)
+[1.458s] -- Generating done (0.0s)
+[1.460s] -- Build files have been written to: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description
+[1.466s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/unitree_go2_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description
+[1.467s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description -- -j8 -l8
+[1.548s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description -- -j8 -l8
+[1.567s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description
+[1.583s] -- Install configuration: ""
+[1.586s] -- Execute custom install script
+[1.586s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/worlds/default.sdf
+[1.610s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/L1_4D_Lidar.dae
+[1.625s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/VLP16_base_1.dae
+[1.643s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/VLP16_base_2.dae
+[1.658s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/VLP16_scan.dae
+[1.677s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/calf.dae
+[1.695s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/calf_mirror.dae
+[1.710s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/foot.dae
+[1.727s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/hip.dae
+[1.742s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/hokuyo.dae
+[1.754s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/thigh.dae
+[1.766s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/thigh_mirror.dae
+[1.778s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/trunk.dae
+[1.795s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/const.xacro
+[1.810s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/leg.xacro
+[1.824s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/lidar_4D_lidar.xacro
+[1.838s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/materials.xacro
+[1.851s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/realsense_d455.xacro
+[1.864s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/unitree_go2_gazebo.xacro
+[1.876s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/unitree_go2_robot.xacro
+[1.888s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/velodyne.xacro
+[1.901s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/ament_index/resource_index/package_run_dependencies/unitree_go2_description
+[1.913s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/ament_index/resource_index/parent_prefix_path/unitree_go2_description
+[1.924s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/environment/ament_prefix_path.sh
+[1.936s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/environment/ament_prefix_path.dsv
+[1.948s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/environment/path.sh
+[1.960s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/environment/path.dsv
+[1.972s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.bash
+[1.984s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.fish
+[1.997s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.sh
+[2.010s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.zsh
+[2.024s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.dsv
+[2.039s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/package.dsv
+[2.051s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/ament_index/resource_index/packages/unitree_go2_description
+[2.063s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/cmake/unitree_go2_descriptionConfig.cmake
+[2.077s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/cmake/unitree_go2_descriptionConfig-version.cmake
+[2.090s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/package.xml
+[2.105s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description

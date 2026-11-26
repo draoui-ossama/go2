@@ -1,0 +1,5 @@
+source;share/unitree_application/local_setup.bash
+source;share/unitree_application/local_setup.dsv
+source;share/unitree_application/local_setup.fish
+source;share/unitree_application/local_setup.sh
+source;share/unitree_application/local_setup.zsh

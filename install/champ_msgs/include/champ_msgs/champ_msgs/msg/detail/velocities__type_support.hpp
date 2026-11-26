@@ -1,0 +1,1 @@
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/rosidl_generator_cpp/champ_msgs/msg/detail/velocities__type_support.hpp

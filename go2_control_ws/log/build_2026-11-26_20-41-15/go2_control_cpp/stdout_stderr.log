@@ -1,0 +1,7 @@
+[31mCMake Error at CMakeLists.txt:1:
+  Parse error.  Expected "(", got unquoted argument with text
+  "~/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws".
+
+[0m
+-- Configuring incomplete, errors occurred!
+gmake: *** [Makefile:226: cmake_check_build_system] Error 1

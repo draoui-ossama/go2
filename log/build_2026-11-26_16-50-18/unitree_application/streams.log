@@ -1,0 +1,40 @@
+[0.017s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_application': AMENT_PREFIX_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/unitree_application -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application
+[0.027s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.028s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.028s]   CMake.
+[0.028s] 
+[0.028s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.028s]   to tell CMake that the project requires at least <min> but has been updated
+[0.028s]   to work with policies introduced by <max> or earlier.
+[0.028s] 
+[0.028s] [0m
+[0.123s] -- The C compiler identification is GNU 15.2.0
+[0.240s] -- The CXX compiler identification is GNU 15.2.0
+[0.251s] -- Detecting C compiler ABI info
+[0.397s] -- Detecting C compiler ABI info - done
+[0.417s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.417s] -- Detecting C compile features
+[0.418s] -- Detecting C compile features - done
+[0.438s] -- Detecting CXX compiler ABI info
+[0.590s] -- Detecting CXX compiler ABI info - done
+[0.614s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.615s] -- Detecting CXX compile features
+[0.616s] -- Detecting CXX compile features - done
+[0.640s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[1.075s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.159s] -- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+[1.215s] -- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[1.232s] -- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[1.258s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.279s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.373s] -- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+[1.378s] -- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+[1.423s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.511s] -- Found champ_msgs: 0.1.0 (/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake)
+[1.570s] -- Found ros_gz_interfaces: 3.0.10 (/opt/ros/lyrical/share/ros_gz_interfaces/cmake)
+[1.608s] [31mCMake Error at CMakeLists.txt:20 (ament_target_dependencies):
+[1.608s]   Unknown CMake command "ament_target_dependencies".
+[1.608s] 
+[1.608s] [0m
+[1.608s] -- Configuring incomplete, errors occurred!
+[1.617s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_application' returned '1': AMENT_PREFIX_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/unitree_application -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_application/foot_contacts_bridge" "TARGETS" "foot_contacts_bridge" "DESTINATION" "lib/unitree_application")

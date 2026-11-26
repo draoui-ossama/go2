@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ" FILES "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ/ament_cmake_core/champConfig.cmake" "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ/ament_cmake_core/champConfig-version.cmake" "DESTINATION" "share/champ/cmake")

@@ -1,0 +1,30 @@
+[0.024s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp
+[0.139s] -- The C compiler identification is GNU 15.2.0
+[0.267s] -- The CXX compiler identification is GNU 15.2.0
+[0.283s] -- Detecting C compiler ABI info
+[0.434s] -- Detecting C compiler ABI info - done
+[0.462s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.462s] -- Detecting C compile features
+[0.463s] -- Detecting C compile features - done
+[0.488s] -- Detecting CXX compiler ABI info
+[0.689s] -- Detecting CXX compiler ABI info - done
+[0.723s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.724s] -- Detecting CXX compile features
+[0.725s] -- Detecting CXX compile features - done
+[0.752s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[1.644s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.784s] -- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+[1.923s] -- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[1.966s] -- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[2.031s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.078s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.274s] -- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+[2.286s] -- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+[2.381s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.586s] -- Found geometry_msgs: 5.9.3 (/opt/ros/lyrical/share/geometry_msgs/cmake)
+[2.674s] [31mCMake Error at CMakeLists.txt:13 (ament_target_dependencies):
+[2.674s]   Unknown CMake command "ament_target_dependencies".
+[2.674s] 
+[2.674s] [0m
+[2.674s] -- Configuring incomplete, errors occurred!
+[2.689s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_msgs" FILES "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/ament_cmake_environment_hooks/library_path.dsv" "DESTINATION" "share/champ_msgs/environment")

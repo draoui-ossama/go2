@@ -1,0 +1,24 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/launch/unitree_go2_launch.py
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/config/gait/gait.yaml
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/config/joints/joints.yaml
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/config/links/links.yaml
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/config/ros_control/ros_control.yaml
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/rviz/rviz.rviz
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/ament_index/resource_index/package_run_dependencies/unitree_go2_sim
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/ament_index/resource_index/parent_prefix_path/unitree_go2_sim
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/environment/ament_prefix_path.sh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/environment/path.sh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/environment/path.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/local_setup.bash
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/local_setup.fish
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/local_setup.sh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/local_setup.zsh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/local_setup.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/package.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/ament_index/resource_index/packages/unitree_go2_sim
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/cmake/unitree_go2_simConfig.cmake
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/cmake/unitree_go2_simConfig-version.cmake
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim/share/unitree_go2_sim/package.xml

@@ -1,0 +1,17 @@
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/lib/unitree_application/foot_contacts_bridge
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/ament_index/resource_index/package_run_dependencies/unitree_application
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/ament_index/resource_index/parent_prefix_path/unitree_application
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/environment/ament_prefix_path.sh
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/environment/ament_prefix_path.dsv
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/environment/path.sh
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/environment/path.dsv
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/local_setup.bash
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/local_setup.fish
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/local_setup.sh
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/local_setup.zsh
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/local_setup.dsv
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/package.dsv
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/ament_index/resource_index/packages/unitree_application
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/cmake/unitree_applicationConfig.cmake
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/cmake/unitree_applicationConfig-version.cmake
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application/share/unitree_application/package.xml

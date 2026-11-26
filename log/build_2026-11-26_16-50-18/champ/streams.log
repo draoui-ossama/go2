@@ -1,0 +1,78 @@
+[0.015s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ
+[0.026s] [0mCMake Deprecation Warning at CMakeLists.txt:2 (cmake_minimum_required):
+[0.026s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.026s]   CMake.
+[0.027s] 
+[0.027s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.027s]   to tell CMake that the project requires at least <min> but has been updated
+[0.027s]   to work with policies introduced by <max> or earlier.
+[0.027s] 
+[0.027s] [0m
+[0.099s] -- The C compiler identification is GNU 15.2.0
+[0.207s] -- The CXX compiler identification is GNU 15.2.0
+[0.224s] -- Detecting C compiler ABI info
+[0.387s] -- Detecting C compiler ABI info - done
+[0.422s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.422s] -- Detecting C compile features
+[0.423s] -- Detecting C compile features - done
+[0.450s] -- Detecting CXX compiler ABI info
+[0.651s] -- Detecting CXX compiler ABI info - done
+[0.687s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.688s] -- Detecting CXX compile features
+[0.690s] -- Detecting CXX compile features - done
+[0.722s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[1.242s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.318s] -- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+[1.391s] -- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[1.411s] -- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[1.447s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.469s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.688s] -- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+[1.700s] -- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+[1.780s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.943s] -- Found ament_lint_auto: 0.20.6 (/opt/ros/lyrical/share/ament_lint_auto/cmake)
+[2.111s] -- Configuring done (2.1s)
+[2.127s] -- Generating done (0.0s)
+[2.177s] -- Build files have been written to: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ
+[2.188s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ
+[2.189s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ -- -j8 -l8
+[2.246s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ -- -j8 -l8
+[2.248s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ
+[2.263s] -- Install configuration: ""
+[2.264s] -- Execute custom install script
+[2.265s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/LICENSE
+[2.284s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/README.md
+[2.301s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/bla/basic_linear_algebra.h
+[2.320s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/bla/memory_delegate.h
+[2.336s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/body_controller/body_controller.h
+[2.352s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/geometry/geometry.h
+[2.370s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/kinematics/kinematics.h
+[2.387s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/leg_controller/leg_controller.h
+[2.403s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/leg_controller/phase_generator.h
+[2.418s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/leg_controller/trajectory_planner.h
+[2.430s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/macros/macros.h
+[2.440s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/odometry/odometry.h
+[2.450s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/quadruped_base/quadruped_base.h
+[2.461s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/quadruped_base/quadruped_components.h
+[2.471s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/quadruped_base/quadruped_joint.h
+[2.481s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/quadruped_base/quadruped_leg.h
+[2.492s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/utils/urdf_loader.h
+[2.506s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/utils/xmlrpc_helpers.h
+[2.521s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/ament_index/resource_index/package_run_dependencies/champ
+[2.535s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/ament_index/resource_index/parent_prefix_path/champ
+[2.549s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/environment/ament_prefix_path.sh
+[2.564s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/environment/ament_prefix_path.dsv
+[2.579s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/environment/path.sh
+[2.594s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/environment/path.dsv
+[2.610s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.bash
+[2.625s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.fish
+[2.641s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.sh
+[2.655s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.zsh
+[2.669s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.dsv
+[2.683s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/package.dsv
+[2.700s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/ament_index/resource_index/packages/champ
+[2.717s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.732s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/cmake/champConfig.cmake
+[2.743s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/cmake/champConfig-version.cmake
+[2.756s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/package.xml
+[2.773s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ

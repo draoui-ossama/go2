@@ -1,0 +1,42 @@
+[ 33%] Built target message_relay
+[ 33%] Built target quadruped_controller
+[ 41%] [32mBuilding CXX object CMakeFiles/state_estimation.dir/src/state_estimation.cpp.o[0m
+[ 58%] Built target message_relay_node
+[ 75%] Built target quadruped_controller_node
+[ 83%] [1m[32mLinking CXX shared library libstate_estimation.so[0m
+[ 83%] Built target state_estimation
+[ 91%] [32mBuilding CXX object CMakeFiles/state_estimation_node.dir/src/state_estimation_node.cpp.o[0m
+[100%] [1m[32mLinking CXX executable state_estimation_node[0m
+[100%] Built target state_estimation_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/config/ekf/base_to_footprint.yaml
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/config/ekf/footprint_to_odom.yaml
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/config/velocity_smoother/velocity_smoother.yaml
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/libquadruped_controller.so
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin/quadruped_controller_node
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/libmessage_relay.so
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin/message_relay_node
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/libstate_estimation.so
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin/state_estimation_node
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/champ_base/quadruped_controller_node
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/champ_base/message_relay_node
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/champ_base/state_estimation_node
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/ament_index/resource_index/package_run_dependencies/champ_base
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/ament_index/resource_index/parent_prefix_path/champ_base
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/ament_prefix_path.sh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/path.sh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/path.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.bash
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.fish
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.sh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.zsh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/package.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/ament_index/resource_index/packages/champ_base
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/champ_baseConfig.cmake
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/champ_baseConfig-version.cmake
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/package.xml

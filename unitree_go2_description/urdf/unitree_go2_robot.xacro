@@ -6,7 +6,7 @@
     <xacro:arg name="DEBUG" default="false"/>
     <xacro:arg name="robot_controllers" default="$(find unitree_go2_sim)/config/ros_control/ros_control.yaml"/>
     <!-- Joint command interface used by ros2_control: "effort" or "position" -->
-    <xacro:arg name="command_interface" default="effort"/>
+    <xacro:arg name="command_interface" default="position"/>
     <!-- Optional sensors, all mounted by default -->
     <xacro:arg name="disable_camera" default="false"/>
     <xacro:arg name="disable_d455" default="false"/>

@@ -1,0 +1,1 @@
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/imu__rosidl_typesupport_introspection_c.h

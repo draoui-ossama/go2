@@ -1,0 +1,72 @@
+[0mCMake Deprecation Warning at CMakeLists.txt:2 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+[0m
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found ament_lint_auto: 0.20.6 (/opt/ros/lyrical/share/ament_lint_auto/cmake)
+-- Configuring done (2.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/LICENSE
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/README.md
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/bla/basic_linear_algebra.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/bla/memory_delegate.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/body_controller/body_controller.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/geometry/geometry.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/kinematics/kinematics.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/leg_controller/leg_controller.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/leg_controller/phase_generator.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/leg_controller/trajectory_planner.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/macros/macros.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/odometry/odometry.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/quadruped_base/quadruped_base.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/quadruped_base/quadruped_components.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/quadruped_base/quadruped_joint.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/quadruped_base/quadruped_leg.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/utils/urdf_loader.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/include/champ/utils/xmlrpc_helpers.h
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/ament_index/resource_index/package_run_dependencies/champ
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/ament_index/resource_index/parent_prefix_path/champ
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/environment/ament_prefix_path.sh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/environment/path.sh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/environment/path.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.bash
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.fish
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.sh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.zsh
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/local_setup.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/package.dsv
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/ament_index/resource_index/packages/champ
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/cmake/champConfig.cmake
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/cmake/champConfig-version.cmake
+-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ/share/champ/package.xml

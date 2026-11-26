@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/cmake_install.cmake",
+		"/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/champ_msgs__py/cmake_install.cmake",
+		"/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/champ_msgs__rs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

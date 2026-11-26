@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_msgs" FILES "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/rosidl_cmake/rosidl_cmake_export_typesupport_targets-extras.cmake" "DESTINATION" "share/champ_msgs/cmake")

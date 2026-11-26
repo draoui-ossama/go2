@@ -1,0 +1,1 @@
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ/ament_cmake_environment_hooks/local_setup.sh

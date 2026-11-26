@@ -1,0 +1,187 @@
+[0.000000] (-) TimerEvent: {}
+[0.000518] (go2_control_cpp) JobQueued: {'identifier': 'go2_control_cpp', 'dependencies': OrderedDict()}
+[0.004703] (go2_control_cpp) JobStarted: {'identifier': 'go2_control_cpp'}
+[0.046015] (go2_control_cpp) JobProgress: {'identifier': 'go2_control_cpp', 'progress': 'cmake'}
+[0.047470] (go2_control_cpp) JobProgress: {'identifier': 'go2_control_cpp', 'progress': 'build'}
+[0.048395] (go2_control_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp', '--', '-j8', '-l8'], 'cwd': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/lyrical/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/lyrical/share', 'USER': 'ossama', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/gz_sim_vendor/share/gz:/opt/ros/lyrical/opt/gz_gui_vendor/share/gz:/opt/ros/lyrical/opt/gz_transport_vendor/share/gz:/opt/ros/lyrical/opt/sdformat_vendor/share/gz:/opt/ros/lyrical/opt/gz_rendering_vendor/share/gz:/opt/ros/lyrical/opt/gz_plugin_vendor/share/gz:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/lyrical/opt/gz_msgs_vendor/share/gz:/opt/ros/lyrical/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib:/opt/ros/lyrical/opt/gz_sim_vendor/lib:/opt/ros/lyrical/opt/gz_sensors_vendor/lib:/opt/ros/lyrical/opt/gz_gui_vendor/lib:/opt/ros/lyrical/opt/gz_transport_vendor/lib:/opt/ros/lyrical/opt/zenoh_cpp_vendor/lib:/opt/ros/lyrical/opt/gz_physics_vendor/lib:/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_rendering_vendor/lib:/opt/ros/lyrical/opt/gz_plugin_vendor/lib:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/lib:/opt/ros/lyrical/opt/gz_msgs_vendor/lib:/opt/ros/lyrical/opt/gz_common_vendor/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/opt/ros/lyrical/opt/gz_ogre_next_vendor/lib:/opt/ros/lyrical/opt/gz_dartsim_vendor/lib:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/ossama', 'OLDPWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '4961', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '4992', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=38bf70a7d812850e880ebf246b085774', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '9298', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'ossama', 'MANAGERPIDFDID': '25290', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ossama', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin:/opt/ros/lyrical/opt/gz_msgs_vendor/bin:/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/opt/gz_ogre_next_vendor/bin:/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '33b7e52db626418dbf682093889f67e9', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': 'eade85185dcf46493db9ef516afa1371', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.CLUJZ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=38bf70a7d812850e880ebf246b085774', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_sim_vendor/lib/python:/opt/ros/lyrical/opt/gz_transport_vendor/lib/python:/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/opt/ros/lyrical/opt/gz_msgs_vendor/lib/python:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[0.099654] (-) TimerEvent: {}
+[0.109430] (go2_control_cpp) StdoutLine: {'line': b'-- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)\n'}
+[0.199780] (-) TimerEvent: {}
+[0.300189] (-) TimerEvent: {}
+[0.400579] (-) TimerEvent: {}
+[0.501200] (-) TimerEvent: {}
+[0.565637] (go2_control_cpp) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.580364] (go2_control_cpp) StdoutLine: {'line': b'-- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)\n'}
+[0.601343] (-) TimerEvent: {}
+[0.626111] (go2_control_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)\n'}
+[0.634997] (go2_control_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)\n'}
+[0.655232] (go2_control_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.677143] (go2_control_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.701689] (-) TimerEvent: {}
+[0.796606] (go2_control_cpp) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)\n'}
+[0.799874] (go2_control_cpp) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.802726] (-) TimerEvent: {}
+[0.853779] (go2_control_cpp) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.902847] (-) TimerEvent: {}
+[0.987517] (go2_control_cpp) StdoutLine: {'line': b'-- Found geometry_msgs: 5.9.3 (/opt/ros/lyrical/share/geometry_msgs/cmake)\n'}
+[1.003106] (-) TimerEvent: {}
+[1.103877] (-) TimerEvent: {}
+[1.204263] (-) TimerEvent: {}
+[1.304620] (-) TimerEvent: {}
+[1.331512] (go2_control_cpp) StdoutLine: {'line': b'-- Configuring done (1.2s)\n'}
+[1.363341] (go2_control_cpp) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.404735] (-) TimerEvent: {}
+[1.429052] (go2_control_cpp) StdoutLine: {'line': b'-- Build files have been written to: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp\n'}
+[1.500875] (go2_control_cpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o\x1b[0m\n'}
+[1.504868] (-) TimerEvent: {}
+[1.605431] (-) TimerEvent: {}
+[1.705791] (-) TimerEvent: {}
+[1.806168] (-) TimerEvent: {}
+[1.906719] (-) TimerEvent: {}
+[2.007076] (-) TimerEvent: {}
+[2.107543] (-) TimerEvent: {}
+[2.207998] (-) TimerEvent: {}
+[2.309111] (-) TimerEvent: {}
+[2.409550] (-) TimerEvent: {}
+[2.509940] (-) TimerEvent: {}
+[2.610361] (-) TimerEvent: {}
+[2.710762] (-) TimerEvent: {}
+[2.811162] (-) TimerEvent: {}
+[2.911554] (-) TimerEvent: {}
+[3.012100] (-) TimerEvent: {}
+[3.113474] (-) TimerEvent: {}
+[3.213861] (-) TimerEvent: {}
+[3.314318] (-) TimerEvent: {}
+[3.414896] (-) TimerEvent: {}
+[3.515661] (-) TimerEvent: {}
+[3.616112] (-) TimerEvent: {}
+[3.716529] (-) TimerEvent: {}
+[3.816983] (-) TimerEvent: {}
+[3.917394] (-) TimerEvent: {}
+[4.017795] (-) TimerEvent: {}
+[4.118342] (-) TimerEvent: {}
+[4.218733] (-) TimerEvent: {}
+[4.319060] (-) TimerEvent: {}
+[4.419460] (-) TimerEvent: {}
+[4.519843] (-) TimerEvent: {}
+[4.621118] (-) TimerEvent: {}
+[4.721466] (-) TimerEvent: {}
+[4.821807] (-) TimerEvent: {}
+[4.922245] (-) TimerEvent: {}
+[5.026138] (-) TimerEvent: {}
+[5.127348] (-) TimerEvent: {}
+[5.227692] (-) TimerEvent: {}
+[5.328118] (-) TimerEvent: {}
+[5.428455] (-) TimerEvent: {}
+[5.528833] (-) TimerEvent: {}
+[5.629268] (-) TimerEvent: {}
+[5.729638] (-) TimerEvent: {}
+[5.830151] (-) TimerEvent: {}
+[5.931274] (-) TimerEvent: {}
+[6.032095] (-) TimerEvent: {}
+[6.133227] (-) TimerEvent: {}
+[6.234038] (-) TimerEvent: {}
+[6.334507] (-) TimerEvent: {}
+[6.434884] (-) TimerEvent: {}
+[6.535279] (-) TimerEvent: {}
+[6.635633] (-) TimerEvent: {}
+[6.736013] (-) TimerEvent: {}
+[6.836408] (-) TimerEvent: {}
+[6.936805] (-) TimerEvent: {}
+[7.037193] (-) TimerEvent: {}
+[7.137577] (-) TimerEvent: {}
+[7.238016] (-) TimerEvent: {}
+[7.338596] (-) TimerEvent: {}
+[7.439012] (-) TimerEvent: {}
+[7.539428] (-) TimerEvent: {}
+[7.640289] (-) TimerEvent: {}
+[7.740747] (-) TimerEvent: {}
+[7.841084] (-) TimerEvent: {}
+[7.941420] (-) TimerEvent: {}
+[8.041778] (-) TimerEvent: {}
+[8.142234] (-) TimerEvent: {}
+[8.242789] (-) TimerEvent: {}
+[8.343308] (-) TimerEvent: {}
+[8.444030] (-) TimerEvent: {}
+[8.544443] (-) TimerEvent: {}
+[8.644793] (-) TimerEvent: {}
+[8.745117] (-) TimerEvent: {}
+[8.845470] (-) TimerEvent: {}
+[8.945854] (-) TimerEvent: {}
+[9.046289] (-) TimerEvent: {}
+[9.146902] (-) TimerEvent: {}
+[9.247418] (-) TimerEvent: {}
+[9.348000] (-) TimerEvent: {}
+[9.448383] (-) TimerEvent: {}
+[9.548829] (-) TimerEvent: {}
+[9.649450] (-) TimerEvent: {}
+[9.750075] (-) TimerEvent: {}
+[9.850504] (-) TimerEvent: {}
+[9.950915] (-) TimerEvent: {}
+[10.052051] (-) TimerEvent: {}
+[10.152418] (-) TimerEvent: {}
+[10.252864] (-) TimerEvent: {}
+[10.353280] (-) TimerEvent: {}
+[10.453683] (-) TimerEvent: {}
+[10.554063] (-) TimerEvent: {}
+[10.654664] (-) TimerEvent: {}
+[10.755083] (-) TimerEvent: {}
+[10.855541] (-) TimerEvent: {}
+[10.955926] (-) TimerEvent: {}
+[11.056277] (-) TimerEvent: {}
+[11.156658] (-) TimerEvent: {}
+[11.257030] (-) TimerEvent: {}
+[11.357504] (-) TimerEvent: {}
+[11.458212] (-) TimerEvent: {}
+[11.558587] (-) TimerEvent: {}
+[11.658973] (-) TimerEvent: {}
+[11.759599] (-) TimerEvent: {}
+[11.859974] (-) TimerEvent: {}
+[11.960378] (-) TimerEvent: {}
+[12.061271] (-) TimerEvent: {}
+[12.161677] (-) TimerEvent: {}
+[12.262054] (-) TimerEvent: {}
+[12.362449] (-) TimerEvent: {}
+[12.462847] (-) TimerEvent: {}
+[12.563251] (-) TimerEvent: {}
+[12.663577] (-) TimerEvent: {}
+[12.764032] (-) TimerEvent: {}
+[12.864454] (-) TimerEvent: {}
+[12.964881] (-) TimerEvent: {}
+[13.065372] (-) TimerEvent: {}
+[13.165841] (-) TimerEvent: {}
+[13.266510] (-) TimerEvent: {}
+[13.366976] (-) TimerEvent: {}
+[13.467353] (-) TimerEvent: {}
+[13.487450] (go2_control_cpp) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking CXX executable go2_controller\x1b[0m\n'}
+[13.567572] (-) TimerEvent: {}
+[13.668671] (-) TimerEvent: {}
+[13.770684] (-) TimerEvent: {}
+[13.863321] (go2_control_cpp) StdoutLine: {'line': b'[100%] Built target go2_controller\n'}
+[13.871227] (-) TimerEvent: {}
+[13.887428] (go2_control_cpp) CommandEnded: {'returncode': 0}
+[13.889194] (go2_control_cpp) JobProgress: {'identifier': 'go2_control_cpp', 'progress': 'install'}
+[13.907554] (go2_control_cpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp'], 'cwd': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/lyrical/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/lyrical/share', 'USER': 'ossama', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/gz_sim_vendor/share/gz:/opt/ros/lyrical/opt/gz_gui_vendor/share/gz:/opt/ros/lyrical/opt/gz_transport_vendor/share/gz:/opt/ros/lyrical/opt/sdformat_vendor/share/gz:/opt/ros/lyrical/opt/gz_rendering_vendor/share/gz:/opt/ros/lyrical/opt/gz_plugin_vendor/share/gz:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/lyrical/opt/gz_msgs_vendor/share/gz:/opt/ros/lyrical/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib:/opt/ros/lyrical/opt/gz_sim_vendor/lib:/opt/ros/lyrical/opt/gz_sensors_vendor/lib:/opt/ros/lyrical/opt/gz_gui_vendor/lib:/opt/ros/lyrical/opt/gz_transport_vendor/lib:/opt/ros/lyrical/opt/zenoh_cpp_vendor/lib:/opt/ros/lyrical/opt/gz_physics_vendor/lib:/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_rendering_vendor/lib:/opt/ros/lyrical/opt/gz_plugin_vendor/lib:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/lib:/opt/ros/lyrical/opt/gz_msgs_vendor/lib:/opt/ros/lyrical/opt/gz_common_vendor/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/opt/ros/lyrical/opt/gz_ogre_next_vendor/lib:/opt/ros/lyrical/opt/gz_dartsim_vendor/lib:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/ossama', 'OLDPWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '4961', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '4992', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=38bf70a7d812850e880ebf246b085774', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '9298', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'ossama', 'MANAGERPIDFDID': '25290', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ossama', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin:/opt/ros/lyrical/opt/gz_msgs_vendor/bin:/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/opt/gz_ogre_next_vendor/bin:/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '33b7e52db626418dbf682093889f67e9', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': 'eade85185dcf46493db9ef516afa1371', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.CLUJZ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=38bf70a7d812850e880ebf246b085774', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_sim_vendor/lib/python:/opt/ros/lyrical/opt/gz_transport_vendor/lib/python:/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/opt/ros/lyrical/opt/gz_msgs_vendor/lib/python:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_sim:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[13.924679] (go2_control_cpp) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.925526] (go2_control_cpp) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[13.926157] (go2_control_cpp) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/lib/go2_control_cpp/go2_controller\n'}
+[13.945541] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/ament_index/resource_index/package_run_dependencies/go2_control_cpp\n'}
+[13.945858] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/ament_index/resource_index/parent_prefix_path/go2_control_cpp\n'}
+[13.946281] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/environment/ament_prefix_path.sh\n'}
+[13.947694] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/environment/ament_prefix_path.dsv\n'}
+[13.948121] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/environment/path.sh\n'}
+[13.948613] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/environment/path.dsv\n'}
+[13.948788] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.bash\n'}
+[13.949030] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.fish\n'}
+[13.949310] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.sh\n'}
+[13.950429] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.zsh\n'}
+[13.951014] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.dsv\n'}
+[13.951197] (go2_control_cpp) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/package.dsv\n'}
+[13.970587] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/ament_index/resource_index/packages/go2_control_cpp\n'}
+[13.971224] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/cmake/go2_control_cppConfig.cmake\n'}
+[13.971777] (-) TimerEvent: {}
+[13.972371] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/cmake/go2_control_cppConfig-version.cmake\n'}
+[13.972633] (go2_control_cpp) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/package.xml\n'}
+[13.975379] (go2_control_cpp) CommandEnded: {'returncode': 0}
+[14.025391] (go2_control_cpp) JobEnded: {'identifier': 'go2_control_cpp', 'rc': 0}
+[14.026438] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_msgs" FILES "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/rosidl_adapter/champ_msgs/msg/Imu.idl" "DESTINATION" "share/champ_msgs/msg")

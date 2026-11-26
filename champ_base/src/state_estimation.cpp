@@ -42,8 +42,17 @@ StateEstimation::StateEstimation():
     last_vel_time_ = clock_.now();
     last_sync_time_ = clock_.now();
       
-    joint_states_subscriber_.subscribe(reinterpret_cast<rclcpp::Node*>(this),  "joint_states");
-    foot_contacts_subscriber_.subscribe(reinterpret_cast<rclcpp::Node*>(this), "foot_contacts");
+    joint_states_subscriber_.subscribe(
+	    reinterpret_cast<rclcpp::Node*>(this),
+	    "joint_states",
+	    rclcpp::QoS(10)
+	);
+
+    foot_contacts_subscriber_.subscribe(
+	    reinterpret_cast<rclcpp::Node*>(this),
+	    "foot_contacts",
+	    rclcpp::QoS(10)
+	);
 
     this->sync = std::make_unique<Sync>(
         SyncPolicy(10), 

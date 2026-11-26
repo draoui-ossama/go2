@@ -312,9 +312,11 @@ def generate_launch_description():
                 executable="spawner",
                 output="screen",
                 arguments=[
-                    "--controller-manager-timeout", "120",  # Longer timeout
-                    "joint_group_effort_controller",  # No --inactive flag to ensure full activation
-                ],
+		    "--controller-manager-timeout", "120",
+		    "--param-file",
+		    LaunchConfiguration("ros_control_file"),
+		    "joint_group_effort_controller",
+		],
             )
         ]
     )

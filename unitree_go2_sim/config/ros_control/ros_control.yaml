@@ -34,7 +34,7 @@ joint_group_effort_controller:
         - rh_lower_leg_joint 
     
     command_interfaces:
-      - effort
+      - position
     state_interfaces:
       - position
       - velocity

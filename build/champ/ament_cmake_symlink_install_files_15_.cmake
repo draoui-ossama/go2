@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ" FILES "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ/package.xml" "DESTINATION" "share/champ")

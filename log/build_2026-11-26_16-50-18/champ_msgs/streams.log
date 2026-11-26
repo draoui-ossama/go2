@@ -1,0 +1,450 @@
+[0.020s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs
+[0.031s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.031s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.032s]   CMake.
+[0.032s] 
+[0.032s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.032s]   to tell CMake that the project requires at least <min> but has been updated
+[0.032s]   to work with policies introduced by <max> or earlier.
+[0.032s] 
+[0.032s] [0m
+[0.101s] -- The C compiler identification is GNU 15.2.0
+[0.209s] -- The CXX compiler identification is GNU 15.2.0
+[0.225s] -- Detecting C compiler ABI info
+[0.392s] -- Detecting C compiler ABI info - done
+[0.429s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.430s] -- Detecting C compile features
+[0.431s] -- Detecting C compile features - done
+[0.463s] -- Detecting CXX compiler ABI info
+[0.662s] -- Detecting CXX compiler ABI info - done
+[0.698s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.699s] -- Detecting CXX compile features
+[0.700s] -- Detecting CXX compile features - done
+[0.731s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[1.250s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.327s] -- Found rosidl_default_generators: 1.8.1 (/opt/ros/lyrical/share/rosidl_default_generators/cmake)
+[1.342s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.443s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.551s] -- Found rosidl_adapter: 5.2.1 (/opt/ros/lyrical/share/rosidl_adapter/cmake)
+[1.556s] -- Found std_msgs: 5.9.3 (/opt/ros/lyrical/share/std_msgs/cmake)
+[1.661s] -- Found geometry_msgs: 5.9.3 (/opt/ros/lyrical/share/geometry_msgs/cmake)
+[1.888s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+[3.389s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.270s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.836s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter Development NumPy Development.Module Development.Embed
+[4.944s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+[4.960s] -- Found ament_lint_auto: 0.20.6 (/opt/ros/lyrical/share/ament_lint_auto/cmake)
+[4.989s] -- Configuring done (5.0s)
+[5.057s] -- Generating done (0.1s)
+[5.078s] -- Build files have been written to: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs
+[5.088s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs
+[5.088s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs -- -j8 -l8
+[5.176s] [  2%] [1m[34mGenerating type hashes for ROS interfaces[0m
+[5.176s] [  2%] [1m[34mGenerating Rust code for ROS interfaces[0m
+[5.516s] [  2%] Built target champ_msgs__rosidl_generator_type_description
+[5.530s] [  3%] [1m[34mGenerating C code for ROS interfaces[0m
+[5.545s] [  3%] [1m[34mGenerating C++ code for ROS interfaces[0m
+[5.553s] [  3%] Built target champ_msgs__rs
+[6.237s] [  3%] Built target champ_msgs__cpp
+[6.514s] [  4%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pid__description.c.o[0m
+[6.515s] [  5%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/velocities__description.c.o[0m
+[6.518s] [  5%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pid__functions.c.o[0m
+[6.519s] [  7%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/imu__functions.c.o[0m
+[6.520s] [  7%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/imu__description.c.o[0m
+[6.522s] [  8%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/velocities__type_support.c.o[0m
+[6.522s] [ 10%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pid__type_support.c.o[0m
+[6.522s] [ 10%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/velocities__functions.c.o[0m
+[6.582s] [ 12%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point__description.c.o[0m
+[6.582s] [ 12%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/imu__type_support.c.o[0m
+[6.594s] [ 13%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point__functions.c.o[0m
+[6.598s] [ 14%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point__type_support.c.o[0m
+[6.620s] [ 15%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point_array__description.c.o[0m
+[6.620s] [ 15%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point_array__functions.c.o[0m
+[6.620s] [ 16%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point_array__type_support.c.o[0m
+[6.621s] [ 17%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/joints__description.c.o[0m
+[6.648s] [ 18%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/joints__functions.c.o[0m
+[6.648s] [ 19%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/joints__type_support.c.o[0m
+[6.651s] [ 20%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts__description.c.o[0m
+[6.671s] [ 21%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts__functions.c.o[0m
+[6.685s] [ 21%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts__type_support.c.o[0m
+[6.686s] [ 23%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts_stamped__functions.c.o[0m
+[6.686s] [ 23%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts_stamped__description.c.o[0m
+[6.703s] [ 24%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts_stamped__type_support.c.o[0m
+[6.713s] [ 25%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pose__description.c.o[0m
+[6.718s] [ 26%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pose__functions.c.o[0m
+[6.734s] [ 27%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pose__type_support.c.o[0m
+[6.785s] [ 27%] [1m[32mLinking C shared library libchamp_msgs__rosidl_generator_c.so[0m
+[6.871s] [ 27%] Built target champ_msgs__rosidl_generator_c
+[6.893s] [ 28%] [1m[34mGenerating C introspection for ROS interfaces[0m
+[6.895s] [ 29%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
+[6.895s] [ 29%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
+[6.898s] [ 30%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[6.901s] [ 31%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
+[7.423s] [ 32%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/velocities__type_support.cpp.o[0m
+[7.423s] [ 34%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/pid__type_support.cpp.o[0m
+[7.423s] [ 34%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/imu__type_support.cpp.o[0m
+[7.423s] [ 34%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/point__type_support.cpp.o[0m
+[7.515s] [ 35%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/point_array__type_support.cpp.o[0m
+[7.543s] [ 36%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/contacts__type_support.cpp.o[0m
+[7.634s] [ 37%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/pose__type_support.cpp.o[0m
+[7.720s] [ 38%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/contacts_stamped__type_support.cpp.o[0m
+[7.732s] [ 39%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/velocities__type_support.cpp.o[0m
+[7.773s] [ 39%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/pid__type_support.cpp.o[0m
+[7.780s] [ 40%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/imu__type_support.cpp.o[0m
+[7.797s] [ 41%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/velocities__type_support.cpp.o[0m
+[7.806s] [ 42%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/joints__type_support.cpp.o[0m
+[7.815s] [ 43%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/pid__type_support.cpp.o[0m
+[7.826s] [ 44%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/velocities__type_support.c.o[0m
+[7.885s] [ 45%] [1m[32mLinking CXX shared library libchamp_msgs__rosidl_typesupport_c.so[0m
+[7.887s] [ 46%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/pid__type_support.c.o[0m
+[7.951s] [ 47%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/imu__type_support.c.o[0m
+[7.959s] [ 47%] Built target champ_msgs__rosidl_typesupport_c
+[8.020s] [ 48%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/point__type_support.c.o[0m
+[8.109s] [ 49%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/point_array__type_support.c.o[0m
+[8.179s] [ 49%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/joints__type_support.c.o[0m
+[8.253s] [ 50%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/contacts__type_support.c.o[0m
+[8.340s] [ 51%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/contacts_stamped__type_support.c.o[0m
+[8.428s] [ 52%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/pose__type_support.c.o[0m
+[8.496s] [ 53%] [1m[32mLinking C shared library libchamp_msgs__rosidl_typesupport_introspection_c.so[0m
+[8.580s] [ 53%] Built target champ_msgs__rosidl_typesupport_introspection_c
+[8.628s] [ 54%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/point_array__type_support.cpp.o[0m
+[8.670s] [ 55%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/velocities__type_support_c.cpp.o[0m
+[8.679s] [ 56%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/point__type_support.cpp.o[0m
+[8.700s] [ 57%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/pid__type_support_c.cpp.o[0m
+[8.736s] [ 58%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/point_array__type_support.cpp.o[0m
+[9.278s] [ 62%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/joints__type_support.cpp.o[0m
+[9.278s] [ 62%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/joints__type_support.cpp.o[0m
+[9.278s] [ 62%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/point__type_support.cpp.o[0m
+[9.278s] [ 62%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/imu__type_support.cpp.o[0m
+[9.618s] [ 62%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/contacts_stamped__type_support.cpp.o[0m
+[9.621s] [ 63%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/imu__type_support_c.cpp.o[0m
+[9.984s] [ 65%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/contacts__type_support.cpp.o[0m
+[9.984s] [ 65%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/contacts__type_support.cpp.o[0m
+[10.185s] [ 67%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/point__type_support_c.cpp.o[0m
+[10.186s] [ 67%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/point_array__type_support_c.cpp.o[0m
+[10.186s] [ 67%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/pose__type_support.cpp.o[0m
+[10.582s] [ 68%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/contacts__type_support_c.cpp.o[0m
+[10.586s] [ 69%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/contacts_stamped__type_support.cpp.o[0m
+[11.008s] [ 70%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/pose__type_support.cpp.o[0m
+[11.093s] [ 71%] [1m[32mLinking CXX shared library libchamp_msgs__rosidl_typesupport_cpp.so[0m
+[11.134s] [ 72%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/contacts_stamped__type_support_c.cpp.o[0m
+[11.134s] [ 74%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/pose__type_support_c.cpp.o[0m
+[11.134s] [ 74%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/joints__type_support_c.cpp.o[0m
+[11.183s] [ 74%] Built target champ_msgs__rosidl_typesupport_cpp
+[11.825s] [ 74%] [1m[32mLinking CXX shared library libchamp_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[11.968s] [ 74%] Built target champ_msgs__rosidl_typesupport_introspection_cpp
+[12.156s] [ 75%] [1m[32mLinking CXX shared library libchamp_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[12.270s] [ 75%] Built target champ_msgs__rosidl_typesupport_fastrtps_c
+[12.293s] [ 76%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
+[13.091s] [ 77%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/velocities__type_support.cpp.o[0m
+[13.092s] [ 77%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/imu__type_support.cpp.o[0m
+[13.093s] [ 80%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/point_array__type_support.cpp.o[0m
+[13.093s] [ 80%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/joints__type_support.cpp.o[0m
+[13.093s] [ 80%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/contacts__type_support.cpp.o[0m
+[13.096s] [ 82%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/point__type_support.cpp.o[0m
+[13.096s] [ 82%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/pid__type_support.cpp.o[0m
+[13.100s] [ 83%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/contacts_stamped__type_support.cpp.o[0m
+[14.324s] [ 83%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/pose__type_support.cpp.o[0m
+[15.108s] [ 84%] [1m[32mLinking CXX shared library libchamp_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[15.235s] [ 84%] Built target champ_msgs__rosidl_typesupport_fastrtps_cpp
+[15.267s] [ 84%] Built target champ_msgs
+[15.314s] [ 85%] [1m[34mGenerating Python code for ROS interfaces[0m
+[16.428s] [ 85%] Built target champ_msgs__py
+[16.460s] [ 87%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_imu_s.c.o[0m
+[16.460s] [ 87%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_pid_s.c.o[0m
+[16.460s] [ 90%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_joints_s.c.o[0m
+[16.463s] [ 90%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_velocities_s.c.o[0m
+[16.463s] [ 90%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_point_s.c.o[0m
+[16.463s] [ 91%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_point_array_s.c.o[0m
+[16.463s] [ 92%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_contacts_s.c.o[0m
+[16.474s] [ 92%] Built target ament_cmake_python_sync_champ_msgs
+[16.666s] [ 93%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_pose_s.c.o[0m
+[16.667s] [ 93%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_contacts_stamped_s.c.o[0m
+[16.845s] [ 94%] [1m[32mLinking C shared library libchamp_msgs__rosidl_generator_py.so[0m
+[16.943s] [ 94%] Built target champ_msgs__rosidl_generator_py
+[16.987s] [ 95%] [32mBuilding C object CMakeFiles/champ_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[16.988s] [ 96%] [32mBuilding C object CMakeFiles/champ_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[16.989s] [ 97%] [32mBuilding C object CMakeFiles/champ_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[17.177s] [ 99%] [1m[32mLinking C shared module rosidl_generator_py/champ_msgs/champ_msgs_s__rosidl_typesupport_c.so[0m
+[17.177s] [ 99%] [1m[32mLinking C shared module rosidl_generator_py/champ_msgs/champ_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[17.178s] [100%] [1m[32mLinking C shared module rosidl_generator_py/champ_msgs/champ_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[17.214s] [100%] Built target champ_msgs_s__rosidl_typesupport_c
+[17.215s] [100%] Built target champ_msgs_s__rosidl_typesupport_introspection_c
+[17.215s] [100%] Built target champ_msgs_s__rosidl_typesupport_fastrtps_c
+[17.305s] running egg_info
+[17.328s] creating champ_msgs.egg-info
+[17.328s] writing champ_msgs.egg-info/PKG-INFO
+[17.328s] writing dependency_links to champ_msgs.egg-info/dependency_links.txt
+[17.329s] writing top-level names to champ_msgs.egg-info/top_level.txt
+[17.329s] writing manifest file 'champ_msgs.egg-info/SOURCES.txt'
+[17.399s] reading manifest file 'champ_msgs.egg-info/SOURCES.txt'
+[17.400s] writing manifest file 'champ_msgs.egg-info/SOURCES.txt'
+[17.444s] [100%] Built target ament_cmake_python_build_champ_msgs_egg
+[17.458s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs -- -j8 -l8
+[17.459s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs
+[17.468s] -- Install configuration: ""
+[17.468s] -- Execute custom install script
+[17.469s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/ament_index/resource_index/rosidl_interfaces/champ_msgs
+[17.480s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Velocities.json
+[17.493s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/PID.json
+[17.510s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Imu.json
+[17.529s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Point.json
+[17.547s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/PointArray.json
+[17.565s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Joints.json
+[17.583s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Contacts.json
+[17.597s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/ContactsStamped.json
+[17.609s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Pose.json
+[17.619s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts.h
+[17.628s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts_stamped.h
+[17.640s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__functions.h
+[17.654s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__struct.h
+[17.666s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__type_support.h
+[17.676s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__functions.h
+[17.686s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__struct.h
+[17.698s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__type_support.h
+[17.716s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__functions.h
+[17.734s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__struct.h
+[17.752s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__type_support.h
+[17.767s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__functions.h
+[17.779s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__struct.h
+[17.794s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__type_support.h
+[17.812s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__functions.h
+[17.830s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__struct.h
+[17.847s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__type_support.h
+[17.863s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__functions.h
+[17.882s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__struct.h
+[17.900s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__type_support.h
+[17.918s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__functions.h
+[17.935s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__struct.h
+[17.952s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__type_support.h
+[17.971s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__functions.h
+[17.991s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__struct.h
+[18.009s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__type_support.h
+[18.027s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__functions.h
+[18.045s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__struct.h
+[18.060s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__type_support.h
+[18.072s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/imu.h
+[18.082s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/joints.h
+[18.091s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pid.h
+[18.101s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point.h
+[18.112s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point_array.h
+[18.124s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pose.h
+[18.135s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_generator_c__visibility_control.h
+[18.145s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/velocities.h
+[18.157s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/environment/library_path.sh
+[18.174s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/environment/library_path.dsv
+[18.194s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_fastrtps_c.h
+[18.212s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_fastrtps_c.h
+[18.229s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_fastrtps_c.h
+[18.243s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_fastrtps_c.h
+[18.253s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_fastrtps_c.h
+[18.266s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_fastrtps_c.h
+[18.283s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_fastrtps_c.h
+[18.297s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_fastrtps_c.h
+[18.308s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_fastrtps_c.h
+[18.317s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[18.327s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_introspection_c.h
+[18.337s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_introspection_c.h
+[18.346s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_introspection_c.h
+[18.356s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_introspection_c.h
+[18.365s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_introspection_c.h
+[18.375s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_introspection_c.h
+[18.385s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_introspection_c.h
+[18.394s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_introspection_c.h
+[18.404s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_introspection_c.h
+[18.414s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[18.423s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts.hpp
+[18.433s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts_stamped.hpp
+[18.442s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__builder.hpp
+[18.452s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__struct.hpp
+[18.462s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__traits.hpp
+[18.471s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__type_support.hpp
+[18.481s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__builder.hpp
+[18.492s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__struct.hpp
+[18.502s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__traits.hpp
+[18.514s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__type_support.hpp
+[18.529s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__builder.hpp
+[18.545s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__struct.hpp
+[18.563s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__traits.hpp
+[18.581s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__type_support.hpp
+[18.599s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__builder.hpp
+[18.617s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__struct.hpp
+[18.630s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__traits.hpp
+[18.640s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__type_support.hpp
+[18.654s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__builder.hpp
+[18.671s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__struct.hpp
+[18.685s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__traits.hpp
+[18.696s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__type_support.hpp
+[18.705s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__builder.hpp
+[18.716s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__struct.hpp
+[18.731s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__traits.hpp
+[18.742s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__type_support.hpp
+[18.757s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__builder.hpp
+[18.775s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__struct.hpp
+[18.791s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__traits.hpp
+[18.802s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__type_support.hpp
+[18.811s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__builder.hpp
+[18.821s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__struct.hpp
+[18.830s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__traits.hpp
+[18.841s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__type_support.hpp
+[18.853s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__builder.hpp
+[18.863s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__struct.hpp
+[18.877s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__traits.hpp
+[18.896s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__type_support.hpp
+[18.913s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/imu.hpp
+[18.931s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/joints.hpp
+[18.947s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pid.hpp
+[18.959s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point.hpp
+[18.969s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point_array.hpp
+[18.983s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pose.hpp
+[19.000s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[19.014s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/velocities.hpp
+[19.026s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_fastrtps_cpp.hpp
+[19.035s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[19.045s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_fastrtps_cpp.hpp
+[19.054s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_fastrtps_cpp.hpp
+[19.066s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_fastrtps_cpp.hpp
+[19.078s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_fastrtps_cpp.hpp
+[19.088s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_fastrtps_cpp.hpp
+[19.098s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_fastrtps_cpp.hpp
+[19.107s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_fastrtps_cpp.hpp
+[19.117s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[19.126s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_introspection_cpp.hpp
+[19.138s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_introspection_cpp.hpp
+[19.150s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_introspection_cpp.hpp
+[19.164s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_introspection_cpp.hpp
+[19.182s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_introspection_cpp.hpp
+[19.201s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_introspection_cpp.hpp
+[19.217s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_introspection_cpp.hpp
+[19.229s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_introspection_cpp.hpp
+[19.239s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_introspection_cpp.hpp
+[19.252s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/environment/pythonpath.sh
+[19.270s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/environment/pythonpath.dsv
+[19.289s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_fastrtps_c.so
+[19.307s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_introspection_c.so
+[19.321s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_c.so
+[19.333s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/rust/Cargo.toml
+[19.343s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/rust/build.rs
+[19.352s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/rust/src/lib.rs
+[19.362s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/rust/src/msg.rs
+[19.371s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/rust/src/msg/rmw.rs
+[19.381s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Velocities.idl
+[19.392s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/PID.idl
+[19.401s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Imu.idl
+[19.412s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Point.idl
+[19.423s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/PointArray.idl
+[19.433s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Joints.idl
+[19.442s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Contacts.idl
+[19.452s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/ContactsStamped.idl
+[19.462s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Pose.idl
+[19.471s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Velocities.msg
+[19.481s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/PID.msg
+[19.492s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Imu.msg
+[19.501s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Point.msg
+[19.511s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/PointArray.msg
+[19.521s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Joints.msg
+[19.530s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Contacts.msg
+[19.540s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/ContactsStamped.msg
+[19.550s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/msg/Pose.msg
+[19.559s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/ament_index/resource_index/package_run_dependencies/champ_msgs
+[19.569s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/ament_index/resource_index/parent_prefix_path/champ_msgs
+[19.579s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/environment/ament_prefix_path.sh
+[19.590s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/environment/ament_prefix_path.dsv
+[19.600s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/environment/path.sh
+[19.610s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/environment/path.dsv
+[19.620s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/local_setup.bash
+[19.629s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/local_setup.fish
+[19.641s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/local_setup.sh
+[19.653s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/local_setup.zsh
+[19.664s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/local_setup.dsv
+[19.674s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/package.dsv
+[19.684s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/ament_index/resource_index/packages/champ_msgs
+[19.694s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs-0.1.0-py3.14.egg-info/PKG-INFO
+[19.704s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs-0.1.0-py3.14.egg-info/SOURCES.txt
+[19.713s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs-0.1.0-py3.14.egg-info/dependency_links.txt
+[19.723s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs-0.1.0-py3.14.egg-info/top_level.txt
+[19.733s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/__init__.py
+[19.743s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_c.c
+[19.752s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[19.763s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[19.773s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_c.so
+[19.773s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_fastrtps_c.so
+[19.773s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_introspection_c.so
+[19.773s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/__init__.py
+[19.787s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_contacts.py
+[19.803s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_contacts_s.c
+[19.817s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_contacts_stamped.py
+[19.828s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_contacts_stamped_s.c
+[19.839s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_imu.py
+[19.849s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_imu_s.c
+[19.859s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_joints.py
+[19.868s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_joints_s.c
+[19.877s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_pid.py
+[19.889s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_pid_s.c
+[19.900s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_point.py
+[19.910s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_point_array.py
+[19.920s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_point_array_s.c
+[19.929s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_point_s.c
+[19.939s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_pose.py
+[19.948s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_pose_s.c
+[19.958s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_velocities.py
+[19.967s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_velocities_s.c
+[19.978s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/py.typed
+[19.992s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake-extras.cmake
+[20.010s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[20.029s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[20.045s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[20.057s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[20.067s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[20.077s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[20.087s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[20.097s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgsConfig.cmake
+[20.106s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgsConfig-version.cmake
+[20.118s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/package.xml
+[20.130s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_c.so
+[20.130s] -- Set non-toolchain portion of runtime path of "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_c.so" to ""
+[20.130s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_c.so
+[20.131s] -- Set non-toolchain portion of runtime path of "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[20.131s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_c.so
+[20.131s] -- Set non-toolchain portion of runtime path of "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_c.so" to ""
+[20.132s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_c.so
+[20.132s] -- Set non-toolchain portion of runtime path of "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_c.so" to ""
+[20.132s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_cpp.so
+[20.133s] -- Set non-toolchain portion of runtime path of "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[20.133s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_cpp.so
+[20.133s] -- Set non-toolchain portion of runtime path of "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[20.133s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_cpp.so
+[20.133s] -- Set non-toolchain portion of runtime path of "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_cpp.so" to ""
+[20.134s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_py.so
+[20.134s] -- Set non-toolchain portion of runtime path of "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_py.so" to ""
+[20.134s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_cExport.cmake
+[20.134s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_cExport-noconfig.cmake
+[20.135s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[20.135s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[20.135s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cExport.cmake
+[20.135s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[20.135s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cExport.cmake
+[20.136s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[20.136s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_cppExport.cmake
+[20.136s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[20.136s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[20.136s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[20.137s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[20.137s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cppExport.cmake
+[20.137s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[20.137s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_pyExport.cmake
+[20.137s] -- Installing: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_pyExport-noconfig.cmake
+[20.225s] Listing '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs'...
+[20.225s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/__init__.py'...
+[20.226s] Listing '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/__init__.py'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_contacts.py'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_contacts_stamped.py'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_imu.py'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_joints.py'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_pid.py'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_point.py'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_point_array.py'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_pose.py'...
+[20.226s] Compiling '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages/champ_msgs/msg/_velocities.py'...
+[20.236s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs

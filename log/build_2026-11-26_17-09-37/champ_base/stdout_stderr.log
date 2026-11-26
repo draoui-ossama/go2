@@ -1,0 +1,53 @@
+-- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found champ_msgs: 0.1.0 (/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/share/champ_msgs/cmake)
+-- Found visualization_msgs: 5.9.3 (/opt/ros/lyrical/share/visualization_msgs/cmake)
+-- Found trajectory_msgs: 5.9.3 (/opt/ros/lyrical/share/trajectory_msgs/cmake)
+-- Found nav_msgs: 5.9.3 (/opt/ros/lyrical/share/nav_msgs/cmake)
+-- Found tf2: 0.45.10 (/opt/ros/lyrical/share/tf2/cmake)
+-- Found tf2_ros: 0.45.10 (/opt/ros/lyrical/share/tf2_ros/cmake)
+-- Found urdf: 2.13.2 (/opt/ros/lyrical/share/urdf/cmake)
+-- Configuring done (0.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base
+[ 16%] [32mBuilding CXX object CMakeFiles/state_estimation.dir/src/state_estimation.cpp.o[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/quadruped_controller.dir/src/quadruped_controller.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/message_relay.dir/src/message_relay.cpp.o[0m
+In file included from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/quadruped_controller.h:38[m[K,
+                 from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/src/quadruped_controller.cpp:29[m[K:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/body_controller/body_controller.h:31:10:[m[K [01;31m[Kfatal error: [m[Kgeometry/geometry.h: No such file or directory
+   31 | #include [01;31m[K<geometry/geometry.h>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:35[m[K,
+                 from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/src/state_estimation.cpp:28[m[K:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/odometry/odometry.h:29:10:[m[K [01;31m[Kfatal error: [m[Kquadruped_base/quadruped_base.h: No such file or directory
+   29 | #include [01;31m[K<quadruped_base/quadruped_base.h>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+compilation terminated.
+gmake[2]: *** [CMakeFiles/quadruped_controller.dir/build.make:79: CMakeFiles/quadruped_controller.dir/src/quadruped_controller.cpp.o] Error 1
+gmake[2]: *** [CMakeFiles/state_estimation.dir/build.make:79: CMakeFiles/state_estimation.dir/src/state_estimation.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:168: CMakeFiles/quadruped_controller.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:296: CMakeFiles/state_estimation.dir/all] Error 2
+In file included from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/utils/urdf_loader.h:32[m[K,
+                 from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/message_relay.h:39[m[K,
+                 from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/src/message_relay.cpp:28[m[K:
+[01m[K/opt/ros/lyrical/include/urdf/urdf/model.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include urdf/model.hpp instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+   35 | #[01;35m[Kwarning[m[K \
+      |  [01;35m[K^~~~~~~[m[K
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/utils/urdf_loader.h:35:10:[m[K [01;31m[Kfatal error: [m[Kquadruped_base/quadruped_base.h: No such file or directory
+   35 | #include [01;31m[K<quadruped_base/quadruped_base.h>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/message_relay.dir/build.make:79: CMakeFiles/message_relay.dir/src/message_relay.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:232: CMakeFiles/message_relay.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

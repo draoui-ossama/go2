@@ -1,0 +1,9 @@
+[  8%] [32mBuilding CXX object CMakeFiles/state_estimation.dir/src/state_estimation.cpp.o[0m
+[ 41%] Built target quadruped_controller
+[ 41%] Built target message_relay
+[ 58%] [32mBuilding CXX object CMakeFiles/quadruped_controller_node.dir/src/quadruped_controller_node.cpp.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/message_relay_node.dir/src/message_relay_node.cpp.o[0m
+[ 66%] [1m[32mLinking CXX executable quadruped_controller_node[0m
+[ 75%] [1m[32mLinking CXX executable message_relay_node[0m
+[ 75%] Built target quadruped_controller_node
+[ 75%] Built target message_relay_node

@@ -1,0 +1,469 @@
+[0.000000] (-) TimerEvent: {}
+[0.000415] (-) JobUnselected: {'identifier': 'champ'}
+[0.000467] (-) JobUnselected: {'identifier': 'champ_msgs'}
+[0.000495] (-) JobUnselected: {'identifier': 'unitree_application'}
+[0.000516] (-) JobUnselected: {'identifier': 'unitree_go2_description'}
+[0.000549] (-) JobUnselected: {'identifier': 'unitree_go2_sim'}
+[0.000569] (champ_base) JobQueued: {'identifier': 'champ_base', 'dependencies': OrderedDict({'champ': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ', 'champ_msgs': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs'})}
+[0.001046] (champ_base) JobStarted: {'identifier': 'champ_base'}
+[0.019859] (champ_base) JobProgress: {'identifier': 'champ_base', 'progress': 'cmake'}
+[0.020353] (champ_base) JobProgress: {'identifier': 'champ_base', 'progress': 'build'}
+[0.020923] (champ_base) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base', '--', '-j8', '-l8'], 'cwd': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/lyrical/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/lyrical/share', 'USER': 'ossama', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/gz_sim_vendor/share/gz:/opt/ros/lyrical/opt/gz_gui_vendor/share/gz:/opt/ros/lyrical/opt/gz_transport_vendor/share/gz:/opt/ros/lyrical/opt/sdformat_vendor/share/gz:/opt/ros/lyrical/opt/gz_rendering_vendor/share/gz:/opt/ros/lyrical/opt/gz_plugin_vendor/share/gz:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/lyrical/opt/gz_msgs_vendor/share/gz:/opt/ros/lyrical/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib:/home/ossama/Desktop/ROBOTICS/unitree/unitree_sdk2/thirdparty/lib/x86_64:/home/ossama/Desktop/ROBOTICS/unitree/unitree_sdk2/thirdparty/lib/x86_64:/opt/ros/lyrical/opt/gz_sim_vendor/lib:/opt/ros/lyrical/opt/gz_sensors_vendor/lib:/opt/ros/lyrical/opt/gz_gui_vendor/lib:/opt/ros/lyrical/opt/gz_transport_vendor/lib:/opt/ros/lyrical/opt/zenoh_cpp_vendor/lib:/opt/ros/lyrical/opt/gz_physics_vendor/lib:/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_rendering_vendor/lib:/opt/ros/lyrical/opt/gz_plugin_vendor/lib:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/lib:/opt/ros/lyrical/opt/gz_msgs_vendor/lib:/opt/ros/lyrical/opt/gz_common_vendor/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/opt/ros/lyrical/opt/gz_ogre_next_vendor/lib:/opt/ros/lyrical/opt/gz_dartsim_vendor/lib:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/ossama', 'OLDPWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '4961', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '4992', 'UNITREE_SDK2_HOME': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_sdk2', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=38bf70a7d812850e880ebf246b085774', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '9298', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'ossama', 'MANAGERPIDFDID': '25290', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ossama', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/opt/gz_msgs_vendor/bin:/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/opt/gz_ogre_next_vendor/bin:/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '9cf8103be86c48779e00c3d95233d6a6', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': 'eade85185dcf46493db9ef516afa1371', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.CLUJZ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=38bf70a7d812850e880ebf246b085774', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_sim_vendor/lib/python:/opt/ros/lyrical/opt/gz_transport_vendor/lib/python:/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/opt/ros/lyrical/opt/gz_msgs_vendor/lib/python:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[0.100035] (-) TimerEvent: {}
+[0.135255] (champ_base) StdoutLine: {'line': b'[ 33%] Built target message_relay\n'}
+[0.135711] (champ_base) StdoutLine: {'line': b'[ 33%] Built target quadruped_controller\n'}
+[0.141603] (champ_base) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/state_estimation.dir/src/state_estimation.cpp.o\x1b[0m\n'}
+[0.178517] (champ_base) StdoutLine: {'line': b'[ 58%] Built target message_relay_node\n'}
+[0.180374] (champ_base) StdoutLine: {'line': b'[ 75%] Built target quadruped_controller_node\n'}
+[0.200179] (-) TimerEvent: {}
+[0.300538] (-) TimerEvent: {}
+[0.400942] (-) TimerEvent: {}
+[0.485144] (champ_base) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/utils/urdf_loader.h:32\x1b[m\x1b[K,\n'}
+[0.485368] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:36\x1b[m\x1b[K,\n'}
+[0.485457] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/src/state_estimation.cpp:28\x1b[m\x1b[K:\n'}
+[0.485542] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/lyrical/include/urdf/urdf/model.h:35:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K#warning This header is obsolete, please include urdf/model.hpp instead [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-Wcpp\x07-Wcpp\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[0.485658] (champ_base) StderrLine: {'line': b'   35 | #\x1b[01;35m\x1b[Kwarning\x1b[m\x1b[K \\\n'}
+[0.485733] (champ_base) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[0.501114] (-) TimerEvent: {}
+[0.507597] (champ_base) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:47\x1b[m\x1b[K:\n'}
+[0.507797] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/lyrical/include/tf2_ros/tf2_ros/transform_broadcaster.h:41:4:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K#warning TRANSFORM_BROADCASTER_HEADER_DEPRECATION [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-Wcpp\x07-Wcpp\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[0.507890] (champ_base) StderrLine: {'line': b'   41 |   #\x1b[01;35m\x1b[Kwarning\x1b[m\x1b[K TRANSFORM_BROADCASTER_HEADER_DEPRECATION\n'}
+[0.507966] (champ_base) StderrLine: {'line': b'      |    \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[0.601293] (-) TimerEvent: {}
+[0.701677] (-) TimerEvent: {}
+[0.802034] (-) TimerEvent: {}
+[0.902379] (-) TimerEvent: {}
+[1.002750] (-) TimerEvent: {}
+[1.103109] (-) TimerEvent: {}
+[1.203442] (-) TimerEvent: {}
+[1.303863] (-) TimerEvent: {}
+[1.404244] (-) TimerEvent: {}
+[1.504623] (-) TimerEvent: {}
+[1.604993] (-) TimerEvent: {}
+[1.705300] (-) TimerEvent: {}
+[1.805640] (-) TimerEvent: {}
+[1.906007] (-) TimerEvent: {}
+[2.006293] (-) TimerEvent: {}
+[2.106578] (-) TimerEvent: {}
+[2.206925] (-) TimerEvent: {}
+[2.307222] (-) TimerEvent: {}
+[2.407557] (-) TimerEvent: {}
+[2.507870] (-) TimerEvent: {}
+[2.578338] (champ_base) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:30\x1b[m\x1b[K,\n'}
+[2.578525] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/geometry/geometry.h:26\x1b[m\x1b[K,\n'}
+[2.578648] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/quadruped_base/quadruped_base.h:31\x1b[m\x1b[K,\n'}
+[2.578767] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/odometry/odometry.h:29\x1b[m\x1b[K,\n'}
+[2.579040] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:35\x1b[m\x1b[K:\n'}
+[2.579356] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:97:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.579556] (champ_base) StderrLine: {'line': b'   97 |     Reference<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst MemT &obj, int rowOff, int colOff) : parent(obj), rowOffset(rowOff), colOffset(colOff) { }\n'}
+[2.579818] (champ_base) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.579930] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:97:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.580112] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:98:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.580187] (champ_base) StderrLine: {'line': b'   98 |     Reference<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst Reference<MemT> &obj) : parent(obj.parent), rowOffset(obj.rowOffset), colOffset(obj.colOffset) { }\n'}
+[2.580255] (champ_base) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.580332] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:98:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.580393] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:215:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.580473] (champ_base) StderrLine: {'line': b'  215 |     Minor<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst MemT &obj, int row, int col) : parent(obj), i(row), j(col) { }\n'}
+[2.580541] (champ_base) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.580610] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:215:16:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.580705] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:233:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.580773] (champ_base) StderrLine: {'line': b'  233 |     Trans<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst MemT &obj) : parent(obj) { }\n'}
+[2.580840] (champ_base) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.580903] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:233:16:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.580965] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:234:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.581033] (champ_base) StderrLine: {'line': b'  234 |     Trans<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst Trans<MemT> &obj) : parent(obj.parent) { }\n'}
+[2.581098] (champ_base) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.581160] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:234:16:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.581234] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:250:41:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.581324] (champ_base) StderrLine: {'line': b'  250 |     HorzCat<leftCols,LeftMemT,RightMemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst LeftMemT &l, const RightMemT &r) : left(l), right(r) { }\n'}
+[2.581411] (champ_base) StderrLine: {'line': b'      |                                         \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.581479] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:250:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.581565] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:251:41:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.581670] (champ_base) StderrLine: {'line': b'  251 |     HorzCat<leftCols,LeftMemT,RightMemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst HorzCat<leftCols,LeftMemT,RightMemT> &obj) : left(obj.left), right(obj.right) { }\n'}
+[2.581759] (champ_base) StderrLine: {'line': b'      |                                         \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.581844] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:251:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.581933] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:253:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for destructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.582020] (champ_base) StderrLine: {'line': b'  253 |     virtual \x1b[01;35m\x1b[K~\x1b[m\x1b[KHorzCat<leftCols,LeftMemT,RightMemT>() { }\n'}
+[2.582082] (champ_base) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.582187] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:253:13:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.582252] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:267:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.582349] (champ_base) StderrLine: {'line': b'  267 |     VertCat<topRows,TopMemT,BottomMemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst TopMemT &t, const BottomMemT &b) : top(t), bottom(b) { }\n'}
+[2.582422] (champ_base) StderrLine: {'line': b'      |                                        \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.582484] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:267:40:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.582583] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:268:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.582670] (champ_base) StderrLine: {'line': b'  268 |     VertCat<topRows,TopMemT,BottomMemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst VertCat<topRows,TopMemT,BottomMemT> &obj) : top(obj.top), bottom(obj.bottom) { }\n'}
+[2.582757] (champ_base) StderrLine: {'line': b'      |                                        \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.582845] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:268:40:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.582912] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:270:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for destructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.583031] (champ_base) StderrLine: {'line': b'  270 |     virtual \x1b[01;35m\x1b[K~\x1b[m\x1b[KVertCat<topRows,TopMemT,BottomMemT>() { }\n'}
+[2.583149] (champ_base) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.583252] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:270:13:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.583316] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:76:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.583390] (champ_base) StderrLine: {'line': b'   76 |     Matrix<rows,cols,MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[K) { }\n'}
+[2.583451] (champ_base) StderrLine: {'line': b'      |                           \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.583525] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:76:27:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.583634] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:77:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.583710] (champ_base) StderrLine: {'line': b'   77 |     Matrix<rows,cols,MemT>(\x1b[01;35m\x1b[KMemT\x1b[m\x1b[K &d) : delegate(d) { }\n'}
+[2.583806] (champ_base) StderrLine: {'line': b'      |                            \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[2.583872] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:77:28:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.583934] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:78:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.584015] (champ_base) StderrLine: {'line': b'   78 |     Matrix<rows,cols,MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Ktypename MemT::elem_t arr[rows][cols]) { *this = arr; }\n'}
+[2.584081] (champ_base) StderrLine: {'line': b'      |                           \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.584144] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:78:27:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.584217] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:82:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.584285] (champ_base) StderrLine: {'line': b'   82 |     Matrix<rows,cols,MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst Matrix<rows,cols,opMemT> &obj) { *this = obj; }\n'}
+[2.584351] (champ_base) StderrLine: {'line': b'      |                           \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.584414] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:82:27:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.608038] (-) TimerEvent: {}
+[2.708384] (-) TimerEvent: {}
+[2.808764] (-) TimerEvent: {}
+[2.909086] (-) TimerEvent: {}
+[3.009360] (-) TimerEvent: {}
+[3.109757] (-) TimerEvent: {}
+[3.210105] (-) TimerEvent: {}
+[3.310439] (-) TimerEvent: {}
+[3.410794] (-) TimerEvent: {}
+[3.511107] (-) TimerEvent: {}
+[3.611442] (-) TimerEvent: {}
+[3.711789] (-) TimerEvent: {}
+[3.812135] (-) TimerEvent: {}
+[3.912460] (-) TimerEvent: {}
+[4.012732] (-) TimerEvent: {}
+[4.113019] (-) TimerEvent: {}
+[4.213371] (-) TimerEvent: {}
+[4.313699] (-) TimerEvent: {}
+[4.414055] (-) TimerEvent: {}
+[4.514335] (-) TimerEvent: {}
+[4.614706] (-) TimerEvent: {}
+[4.715037] (-) TimerEvent: {}
+[4.815374] (-) TimerEvent: {}
+[4.915729] (-) TimerEvent: {}
+[5.016040] (-) TimerEvent: {}
+[5.116462] (-) TimerEvent: {}
+[5.216897] (-) TimerEvent: {}
+[5.317195] (-) TimerEvent: {}
+[5.417510] (-) TimerEvent: {}
+[5.517826] (-) TimerEvent: {}
+[5.618150] (-) TimerEvent: {}
+[5.718489] (-) TimerEvent: {}
+[5.818836] (-) TimerEvent: {}
+[5.919150] (-) TimerEvent: {}
+[6.019477] (-) TimerEvent: {}
+[6.119834] (-) TimerEvent: {}
+[6.220192] (-) TimerEvent: {}
+[6.320559] (-) TimerEvent: {}
+[6.420944] (-) TimerEvent: {}
+[6.521328] (-) TimerEvent: {}
+[6.621688] (-) TimerEvent: {}
+[6.722012] (-) TimerEvent: {}
+[6.822364] (-) TimerEvent: {}
+[6.922768] (-) TimerEvent: {}
+[7.023154] (-) TimerEvent: {}
+[7.123455] (-) TimerEvent: {}
+[7.223815] (-) TimerEvent: {}
+[7.324169] (-) TimerEvent: {}
+[7.424530] (-) TimerEvent: {}
+[7.524970] (-) TimerEvent: {}
+[7.625264] (-) TimerEvent: {}
+[7.725602] (-) TimerEvent: {}
+[7.825963] (-) TimerEvent: {}
+[7.926302] (-) TimerEvent: {}
+[8.026627] (-) TimerEvent: {}
+[8.126899] (-) TimerEvent: {}
+[8.227226] (-) TimerEvent: {}
+[8.327562] (-) TimerEvent: {}
+[8.427922] (-) TimerEvent: {}
+[8.528268] (-) TimerEvent: {}
+[8.628559] (-) TimerEvent: {}
+[8.728894] (-) TimerEvent: {}
+[8.829243] (-) TimerEvent: {}
+[8.929596] (-) TimerEvent: {}
+[9.029998] (-) TimerEvent: {}
+[9.130325] (-) TimerEvent: {}
+[9.230643] (-) TimerEvent: {}
+[9.330981] (-) TimerEvent: {}
+[9.431339] (-) TimerEvent: {}
+[9.531648] (-) TimerEvent: {}
+[9.631941] (-) TimerEvent: {}
+[9.732276] (-) TimerEvent: {}
+[9.832625] (-) TimerEvent: {}
+[9.932999] (-) TimerEvent: {}
+[10.033362] (-) TimerEvent: {}
+[10.133695] (-) TimerEvent: {}
+[10.234087] (-) TimerEvent: {}
+[10.334441] (-) TimerEvent: {}
+[10.434848] (-) TimerEvent: {}
+[10.535206] (-) TimerEvent: {}
+[10.635496] (-) TimerEvent: {}
+[10.735898] (-) TimerEvent: {}
+[10.836271] (-) TimerEvent: {}
+[10.936631] (-) TimerEvent: {}
+[11.037005] (-) TimerEvent: {}
+[11.137296] (-) TimerEvent: {}
+[11.237734] (-) TimerEvent: {}
+[11.338106] (-) TimerEvent: {}
+[11.438479] (-) TimerEvent: {}
+[11.538855] (-) TimerEvent: {}
+[11.639158] (-) TimerEvent: {}
+[11.739521] (-) TimerEvent: {}
+[11.839914] (-) TimerEvent: {}
+[11.940269] (-) TimerEvent: {}
+[12.040638] (-) TimerEvent: {}
+[12.140934] (-) TimerEvent: {}
+[12.241342] (-) TimerEvent: {}
+[12.341705] (-) TimerEvent: {}
+[12.442078] (-) TimerEvent: {}
+[12.542432] (-) TimerEvent: {}
+[12.642785] (-) TimerEvent: {}
+[12.743144] (-) TimerEvent: {}
+[12.843506] (-) TimerEvent: {}
+[12.943888] (-) TimerEvent: {}
+[13.044238] (-) TimerEvent: {}
+[13.144560] (-) TimerEvent: {}
+[13.244936] (-) TimerEvent: {}
+[13.345281] (-) TimerEvent: {}
+[13.445623] (-) TimerEvent: {}
+[13.545979] (-) TimerEvent: {}
+[13.646278] (-) TimerEvent: {}
+[13.746668] (-) TimerEvent: {}
+[13.846976] (-) TimerEvent: {}
+[13.947364] (-) TimerEvent: {}
+[14.047791] (-) TimerEvent: {}
+[14.148089] (-) TimerEvent: {}
+[14.248467] (-) TimerEvent: {}
+[14.348886] (-) TimerEvent: {}
+[14.449255] (-) TimerEvent: {}
+[14.549614] (-) TimerEvent: {}
+[14.649987] (-) TimerEvent: {}
+[14.750366] (-) TimerEvent: {}
+[14.850717] (-) TimerEvent: {}
+[14.951093] (-) TimerEvent: {}
+[15.051445] (-) TimerEvent: {}
+[15.151760] (-) TimerEvent: {}
+[15.252148] (-) TimerEvent: {}
+[15.352502] (-) TimerEvent: {}
+[15.452917] (-) TimerEvent: {}
+[15.553273] (-) TimerEvent: {}
+[15.653600] (-) TimerEvent: {}
+[15.753973] (-) TimerEvent: {}
+[15.854320] (-) TimerEvent: {}
+[15.954673] (-) TimerEvent: {}
+[16.055003] (-) TimerEvent: {}
+[16.155292] (-) TimerEvent: {}
+[16.255679] (-) TimerEvent: {}
+[16.356019] (-) TimerEvent: {}
+[16.456390] (-) TimerEvent: {}
+[16.556782] (-) TimerEvent: {}
+[16.657120] (-) TimerEvent: {}
+[16.757475] (-) TimerEvent: {}
+[16.857898] (-) TimerEvent: {}
+[16.958265] (-) TimerEvent: {}
+[17.058633] (-) TimerEvent: {}
+[17.158960] (-) TimerEvent: {}
+[17.259310] (-) TimerEvent: {}
+[17.359718] (-) TimerEvent: {}
+[17.460179] (-) TimerEvent: {}
+[17.560559] (-) TimerEvent: {}
+[17.660901] (-) TimerEvent: {}
+[17.726295] (champ_base) StdoutLine: {'line': b'[ 83%] \x1b[1m\x1b[32mLinking CXX shared library libstate_estimation.so\x1b[0m\n'}
+[17.761053] (-) TimerEvent: {}
+[17.861498] (-) TimerEvent: {}
+[17.961824] (-) TimerEvent: {}
+[18.062268] (-) TimerEvent: {}
+[18.162677] (-) TimerEvent: {}
+[18.263132] (-) TimerEvent: {}
+[18.363583] (-) TimerEvent: {}
+[18.464013] (-) TimerEvent: {}
+[18.564366] (-) TimerEvent: {}
+[18.664673] (-) TimerEvent: {}
+[18.669701] (champ_base) StdoutLine: {'line': b'[ 83%] Built target state_estimation\n'}
+[18.701827] (champ_base) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding CXX object CMakeFiles/state_estimation_node.dir/src/state_estimation_node.cpp.o\x1b[0m\n'}
+[18.764802] (-) TimerEvent: {}
+[18.865106] (-) TimerEvent: {}
+[18.965413] (-) TimerEvent: {}
+[19.060481] (champ_base) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/utils/urdf_loader.h:32\x1b[m\x1b[K,\n'}
+[19.060747] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:36\x1b[m\x1b[K,\n'}
+[19.060878] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/src/state_estimation_node.cpp:28\x1b[m\x1b[K:\n'}
+[19.060993] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/lyrical/include/urdf/urdf/model.h:35:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K#warning This header is obsolete, please include urdf/model.hpp instead [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-Wcpp\x07-Wcpp\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[19.061157] (champ_base) StderrLine: {'line': b'   35 | #\x1b[01;35m\x1b[Kwarning\x1b[m\x1b[K \\\n'}
+[19.061270] (champ_base) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[19.065539] (-) TimerEvent: {}
+[19.083205] (champ_base) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:47\x1b[m\x1b[K:\n'}
+[19.083392] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/lyrical/include/tf2_ros/tf2_ros/transform_broadcaster.h:41:4:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K#warning TRANSFORM_BROADCASTER_HEADER_DEPRECATION [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-Wcpp\x07-Wcpp\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[19.083508] (champ_base) StderrLine: {'line': b'   41 |   #\x1b[01;35m\x1b[Kwarning\x1b[m\x1b[K TRANSFORM_BROADCASTER_HEADER_DEPRECATION\n'}
+[19.083617] (champ_base) StderrLine: {'line': b'      |    \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[19.165720] (-) TimerEvent: {}
+[19.266093] (-) TimerEvent: {}
+[19.366477] (-) TimerEvent: {}
+[19.466930] (-) TimerEvent: {}
+[19.567328] (-) TimerEvent: {}
+[19.667702] (-) TimerEvent: {}
+[19.768026] (-) TimerEvent: {}
+[19.868378] (-) TimerEvent: {}
+[19.968772] (-) TimerEvent: {}
+[20.069182] (-) TimerEvent: {}
+[20.169544] (-) TimerEvent: {}
+[20.269878] (-) TimerEvent: {}
+[20.370193] (-) TimerEvent: {}
+[20.470544] (-) TimerEvent: {}
+[20.570837] (-) TimerEvent: {}
+[20.671182] (-) TimerEvent: {}
+[20.771462] (-) TimerEvent: {}
+[20.871800] (-) TimerEvent: {}
+[20.972116] (-) TimerEvent: {}
+[21.072482] (-) TimerEvent: {}
+[21.144717] (champ_base) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:30\x1b[m\x1b[K,\n'}
+[21.144904] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/geometry/geometry.h:26\x1b[m\x1b[K,\n'}
+[21.145030] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/quadruped_base/quadruped_base.h:31\x1b[m\x1b[K,\n'}
+[21.145285] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/odometry/odometry.h:29\x1b[m\x1b[K,\n'}
+[21.145504] (champ_base) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:35\x1b[m\x1b[K:\n'}
+[21.145828] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:97:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.146010] (champ_base) StderrLine: {'line': b'   97 |     Reference<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst MemT &obj, int rowOff, int colOff) : parent(obj), rowOffset(rowOff), colOffset(colOff) { }\n'}
+[21.146210] (champ_base) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.146321] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:97:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.146525] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:98:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.146729] (champ_base) StderrLine: {'line': b'   98 |     Reference<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst Reference<MemT> &obj) : parent(obj.parent), rowOffset(obj.rowOffset), colOffset(obj.colOffset) { }\n'}
+[21.146841] (champ_base) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.146950] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:98:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.147062] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:215:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.147184] (champ_base) StderrLine: {'line': b'  215 |     Minor<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst MemT &obj, int row, int col) : parent(obj), i(row), j(col) { }\n'}
+[21.147299] (champ_base) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.147409] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:215:16:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.147518] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:233:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.147639] (champ_base) StderrLine: {'line': b'  233 |     Trans<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst MemT &obj) : parent(obj) { }\n'}
+[21.147741] (champ_base) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.147841] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:233:16:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.147947] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:234:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.148048] (champ_base) StderrLine: {'line': b'  234 |     Trans<MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst Trans<MemT> &obj) : parent(obj.parent) { }\n'}
+[21.148144] (champ_base) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.148239] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:234:16:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.148335] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:250:41:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.148447] (champ_base) StderrLine: {'line': b'  250 |     HorzCat<leftCols,LeftMemT,RightMemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst LeftMemT &l, const RightMemT &r) : left(l), right(r) { }\n'}
+[21.148574] (champ_base) StderrLine: {'line': b'      |                                         \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.148691] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:250:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.148808] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:251:41:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.148943] (champ_base) StderrLine: {'line': b'  251 |     HorzCat<leftCols,LeftMemT,RightMemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst HorzCat<leftCols,LeftMemT,RightMemT> &obj) : left(obj.left), right(obj.right) { }\n'}
+[21.149055] (champ_base) StderrLine: {'line': b'      |                                         \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.149134] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:251:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.149222] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:253:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for destructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.149313] (champ_base) StderrLine: {'line': b'  253 |     virtual \x1b[01;35m\x1b[K~\x1b[m\x1b[KHorzCat<leftCols,LeftMemT,RightMemT>() { }\n'}
+[21.149393] (champ_base) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.149471] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:253:13:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.149591] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:267:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.149705] (champ_base) StderrLine: {'line': b'  267 |     VertCat<topRows,TopMemT,BottomMemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst TopMemT &t, const BottomMemT &b) : top(t), bottom(b) { }\n'}
+[21.149791] (champ_base) StderrLine: {'line': b'      |                                        \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.149873] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:267:40:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.149949] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:268:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.150075] (champ_base) StderrLine: {'line': b'  268 |     VertCat<topRows,TopMemT,BottomMemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst VertCat<topRows,TopMemT,BottomMemT> &obj) : top(obj.top), bottom(obj.bottom) { }\n'}
+[21.150156] (champ_base) StderrLine: {'line': b'      |                                        \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.150244] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:268:40:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.150329] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:270:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for destructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.150465] (champ_base) StderrLine: {'line': b'  270 |     virtual \x1b[01;35m\x1b[K~\x1b[m\x1b[KVertCat<topRows,TopMemT,BottomMemT>() { }\n'}
+[21.150628] (champ_base) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.150736] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:270:13:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.150829] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:76:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.150931] (champ_base) StderrLine: {'line': b'   76 |     Matrix<rows,cols,MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[K) { }\n'}
+[21.151038] (champ_base) StderrLine: {'line': b'      |                           \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.151179] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:76:27:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.151275] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:77:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.151375] (champ_base) StderrLine: {'line': b'   77 |     Matrix<rows,cols,MemT>(\x1b[01;35m\x1b[KMemT\x1b[m\x1b[K &d) : delegate(d) { }\n'}
+[21.151474] (champ_base) StderrLine: {'line': b'      |                            \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[21.151595] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:77:28:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.151727] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:78:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.151836] (champ_base) StderrLine: {'line': b'   78 |     Matrix<rows,cols,MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Ktypename MemT::elem_t arr[rows][cols]) { *this = arr; }\n'}
+[21.151964] (champ_base) StderrLine: {'line': b'      |                           \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.152076] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:78:27:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.152183] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:82:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktemplate-id not allowed for constructor in C++20 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor\x07-Wtemplate-id-cdtor\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.152304] (champ_base) StderrLine: {'line': b'   82 |     Matrix<rows,cols,MemT>\x1b[01;35m\x1b[K(\x1b[m\x1b[Kconst Matrix<rows,cols,opMemT> &obj) { *this = obj; }\n'}
+[21.152416] (champ_base) StderrLine: {'line': b'      |                           \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[21.152529] (champ_base) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:82:27:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kremove the \xe2\x80\x98\x1b[01m\x1b[K< >\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.172627] (-) TimerEvent: {}
+[21.272897] (-) TimerEvent: {}
+[21.373300] (-) TimerEvent: {}
+[21.473668] (-) TimerEvent: {}
+[21.573993] (-) TimerEvent: {}
+[21.674351] (-) TimerEvent: {}
+[21.774636] (-) TimerEvent: {}
+[21.874928] (-) TimerEvent: {}
+[21.975265] (-) TimerEvent: {}
+[22.075600] (-) TimerEvent: {}
+[22.175942] (-) TimerEvent: {}
+[22.276255] (-) TimerEvent: {}
+[22.376616] (-) TimerEvent: {}
+[22.476942] (-) TimerEvent: {}
+[22.577289] (-) TimerEvent: {}
+[22.677611] (-) TimerEvent: {}
+[22.777913] (-) TimerEvent: {}
+[22.878292] (-) TimerEvent: {}
+[22.978708] (-) TimerEvent: {}
+[23.079054] (-) TimerEvent: {}
+[23.179429] (-) TimerEvent: {}
+[23.279726] (-) TimerEvent: {}
+[23.380017] (-) TimerEvent: {}
+[23.480319] (-) TimerEvent: {}
+[23.580612] (-) TimerEvent: {}
+[23.680887] (-) TimerEvent: {}
+[23.781228] (-) TimerEvent: {}
+[23.881540] (-) TimerEvent: {}
+[23.981819] (-) TimerEvent: {}
+[24.082141] (-) TimerEvent: {}
+[24.182466] (-) TimerEvent: {}
+[24.282792] (-) TimerEvent: {}
+[24.383159] (-) TimerEvent: {}
+[24.483520] (-) TimerEvent: {}
+[24.583905] (-) TimerEvent: {}
+[24.684271] (-) TimerEvent: {}
+[24.784616] (-) TimerEvent: {}
+[24.884954] (-) TimerEvent: {}
+[24.985301] (-) TimerEvent: {}
+[25.003082] (champ_base) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking CXX executable state_estimation_node\x1b[0m\n'}
+[25.085511] (-) TimerEvent: {}
+[25.186115] (-) TimerEvent: {}
+[25.286674] (-) TimerEvent: {}
+[25.387101] (-) TimerEvent: {}
+[25.487434] (-) TimerEvent: {}
+[25.567911] (champ_base) StdoutLine: {'line': b'[100%] Built target state_estimation_node\n'}
+[25.585421] (champ_base) CommandEnded: {'returncode': 0}
+[25.587757] (champ_base) JobProgress: {'identifier': 'champ_base', 'progress': 'install'}
+[25.587870] (-) TimerEvent: {}
+[25.607028] (champ_base) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base'], 'cwd': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/lyrical/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/lyrical/share', 'USER': 'ossama', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/gz_sim_vendor/share/gz:/opt/ros/lyrical/opt/gz_gui_vendor/share/gz:/opt/ros/lyrical/opt/gz_transport_vendor/share/gz:/opt/ros/lyrical/opt/sdformat_vendor/share/gz:/opt/ros/lyrical/opt/gz_rendering_vendor/share/gz:/opt/ros/lyrical/opt/gz_plugin_vendor/share/gz:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/lyrical/opt/gz_msgs_vendor/share/gz:/opt/ros/lyrical/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib:/home/ossama/Desktop/ROBOTICS/unitree/unitree_sdk2/thirdparty/lib/x86_64:/home/ossama/Desktop/ROBOTICS/unitree/unitree_sdk2/thirdparty/lib/x86_64:/opt/ros/lyrical/opt/gz_sim_vendor/lib:/opt/ros/lyrical/opt/gz_sensors_vendor/lib:/opt/ros/lyrical/opt/gz_gui_vendor/lib:/opt/ros/lyrical/opt/gz_transport_vendor/lib:/opt/ros/lyrical/opt/zenoh_cpp_vendor/lib:/opt/ros/lyrical/opt/gz_physics_vendor/lib:/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_rendering_vendor/lib:/opt/ros/lyrical/opt/gz_plugin_vendor/lib:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/lib:/opt/ros/lyrical/opt/gz_msgs_vendor/lib:/opt/ros/lyrical/opt/gz_common_vendor/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/opt/ros/lyrical/opt/gz_ogre_next_vendor/lib:/opt/ros/lyrical/opt/gz_dartsim_vendor/lib:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/ossama', 'OLDPWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '4961', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '4992', 'UNITREE_SDK2_HOME': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_sdk2', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=38bf70a7d812850e880ebf246b085774', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '9298', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'ossama', 'MANAGERPIDFDID': '25290', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ossama', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/opt/gz_msgs_vendor/bin:/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/opt/gz_ogre_next_vendor/bin:/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '9cf8103be86c48779e00c3d95233d6a6', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': 'eade85185dcf46493db9ef516afa1371', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.CLUJZ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=38bf70a7d812850e880ebf246b085774', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_sim_vendor/lib/python:/opt/ros/lyrical/opt/gz_transport_vendor/lib/python:/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/opt/ros/lyrical/opt/gz_msgs_vendor/lib/python:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[25.623266] (champ_base) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[25.624210] (champ_base) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[25.625202] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/config/ekf/base_to_footprint.yaml\n'}
+[25.645471] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/config/ekf/footprint_to_odom.yaml\n'}
+[25.663205] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/config/velocity_smoother/velocity_smoother.yaml\n'}
+[25.680788] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/libquadruped_controller.so\n'}
+[25.688022] (-) TimerEvent: {}
+[25.699607] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin/quadruped_controller_node\n'}
+[25.718240] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/libmessage_relay.so\n'}
+[25.731882] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin/message_relay_node\n'}
+[25.742910] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/libstate_estimation.so\n'}
+[25.757614] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin/state_estimation_node\n'}
+[25.777418] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/champ_base/quadruped_controller_node\n'}
+[25.788185] (-) TimerEvent: {}
+[25.797311] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/champ_base/message_relay_node\n'}
+[25.816759] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/champ_base/state_estimation_node\n'}
+[25.837691] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/ament_index/resource_index/package_run_dependencies/champ_base\n'}
+[25.855852] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/ament_index/resource_index/parent_prefix_path/champ_base\n'}
+[25.869677] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/ament_prefix_path.sh\n'}
+[25.880308] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/ament_prefix_path.dsv\n'}
+[25.888334] (-) TimerEvent: {}
+[25.892896] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/path.sh\n'}
+[25.911824] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/path.dsv\n'}
+[25.929559] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.bash\n'}
+[25.942110] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.fish\n'}
+[25.953196] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.sh\n'}
+[25.963395] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.zsh\n'}
+[25.974274] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.dsv\n'}
+[25.984381] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/package.dsv\n'}
+[25.988471] (-) TimerEvent: {}
+[25.995170] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/ament_index/resource_index/packages/champ_base\n'}
+[26.006214] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[26.016275] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[26.027111] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/champ_baseConfig.cmake\n'}
+[26.038588] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/champ_baseConfig-version.cmake\n'}
+[26.050010] (champ_base) StdoutLine: {'line': b'-- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/package.xml\n'}
+[26.062494] (champ_base) CommandEnded: {'returncode': 0}
+[26.088676] (-) TimerEvent: {}
+[26.093800] (champ_base) JobEnded: {'identifier': 'champ_base', 'rc': 0}
+[26.094673] (-) EventReactorShutdown: {}

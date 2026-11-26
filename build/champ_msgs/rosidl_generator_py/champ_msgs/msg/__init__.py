@@ -1,0 +1,9 @@
+from champ_msgs.msg._contacts import Contacts as Contacts  # noqa: F401
+from champ_msgs.msg._contacts_stamped import ContactsStamped as ContactsStamped  # noqa: F401
+from champ_msgs.msg._imu import Imu as Imu  # noqa: F401
+from champ_msgs.msg._joints import Joints as Joints  # noqa: F401
+from champ_msgs.msg._pid import PID as PID  # noqa: F401
+from champ_msgs.msg._point import Point as Point  # noqa: F401
+from champ_msgs.msg._point_array import PointArray as PointArray  # noqa: F401
+from champ_msgs.msg._pose import Pose as Pose  # noqa: F401
+from champ_msgs.msg._velocities import Velocities as Velocities  # noqa: F401

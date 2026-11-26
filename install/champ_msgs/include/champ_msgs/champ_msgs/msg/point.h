@@ -1,0 +1,1 @@
+/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/rosidl_generator_c/champ_msgs/msg/point.h

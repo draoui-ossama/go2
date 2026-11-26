@@ -1,0 +1,9 @@
+[0.049s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8
+[0.093s] [31mCMake Error at CMakeLists.txt:1:
+[0.094s]   Parse error.  Expected "(", got unquoted argument with text
+[0.094s]   "~/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws".
+[0.094s] 
+[0.094s] [0m
+[0.094s] -- Configuring incomplete, errors occurred!
+[0.097s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.105s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8

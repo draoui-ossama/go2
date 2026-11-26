@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/unitree_go2_description" FILES "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/unitree_go2_description" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

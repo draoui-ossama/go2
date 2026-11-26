@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_msgs/rosidl_generator_py/champ_msgs/champ_msgs_s__rosidl_typesupport_introspection_c.so" "TARGETS" "champ_msgs_s__rosidl_typesupport_introspection_c" "DESTINATION" "lib/python3.14/site-packages/champ_msgs")

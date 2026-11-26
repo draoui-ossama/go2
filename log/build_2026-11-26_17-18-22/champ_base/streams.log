@@ -1,0 +1,196 @@
+[0.021s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base': CMAKE_PREFIX_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base -- -j8 -l8
+[0.135s] [ 33%] Built target message_relay
+[0.135s] [ 33%] Built target quadruped_controller
+[0.141s] [ 41%] [32mBuilding CXX object CMakeFiles/state_estimation.dir/src/state_estimation.cpp.o[0m
+[0.178s] [ 58%] Built target message_relay_node
+[0.179s] [ 75%] Built target quadruped_controller_node
+[0.484s] In file included from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/utils/urdf_loader.h:32[m[K,
+[0.484s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:36[m[K,
+[0.484s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/src/state_estimation.cpp:28[m[K:
+[0.485s] [01m[K/opt/ros/lyrical/include/urdf/urdf/model.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include urdf/model.hpp instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+[0.485s]    35 | #[01;35m[Kwarning[m[K \
+[0.485s]       |  [01;35m[K^~~~~~~[m[K
+[0.507s] In file included from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:47[m[K:
+[0.507s] [01m[K/opt/ros/lyrical/include/tf2_ros/tf2_ros/transform_broadcaster.h:41:4:[m[K [01;35m[Kwarning: [m[K#warning TRANSFORM_BROADCASTER_HEADER_DEPRECATION [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+[0.507s]    41 |   #[01;35m[Kwarning[m[K TRANSFORM_BROADCASTER_HEADER_DEPRECATION
+[0.507s]       |    [01;35m[K^~~~~~~[m[K
+[2.577s] In file included from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:30[m[K,
+[2.578s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/geometry/geometry.h:26[m[K,
+[2.578s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/quadruped_base/quadruped_base.h:31[m[K,
+[2.578s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/odometry/odometry.h:29[m[K,
+[2.578s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:35[m[K:
+[2.578s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:97:20:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.579s]    97 |     Reference<MemT>[01;35m[K([m[Kconst MemT &obj, int rowOff, int colOff) : parent(obj), rowOffset(rowOff), colOffset(colOff) { }
+[2.579s]       |                    [01;35m[K^[m[K
+[2.579s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:97:20:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.579s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:98:20:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.579s]    98 |     Reference<MemT>[01;35m[K([m[Kconst Reference<MemT> &obj) : parent(obj.parent), rowOffset(obj.rowOffset), colOffset(obj.colOffset) { }
+[2.579s]       |                    [01;35m[K^[m[K
+[2.579s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:98:20:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.579s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:215:16:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.579s]   215 |     Minor<MemT>[01;35m[K([m[Kconst MemT &obj, int row, int col) : parent(obj), i(row), j(col) { }
+[2.580s]       |                [01;35m[K^[m[K
+[2.580s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:215:16:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.580s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:233:16:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.580s]   233 |     Trans<MemT>[01;35m[K([m[Kconst MemT &obj) : parent(obj) { }
+[2.580s]       |                [01;35m[K^[m[K
+[2.580s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:233:16:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.580s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:234:16:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.580s]   234 |     Trans<MemT>[01;35m[K([m[Kconst Trans<MemT> &obj) : parent(obj.parent) { }
+[2.580s]       |                [01;35m[K^[m[K
+[2.580s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:234:16:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.580s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:250:41:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.580s]   250 |     HorzCat<leftCols,LeftMemT,RightMemT>[01;35m[K([m[Kconst LeftMemT &l, const RightMemT &r) : left(l), right(r) { }
+[2.580s]       |                                         [01;35m[K^[m[K
+[2.580s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:250:41:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.581s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:251:41:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.581s]   251 |     HorzCat<leftCols,LeftMemT,RightMemT>[01;35m[K([m[Kconst HorzCat<leftCols,LeftMemT,RightMemT> &obj) : left(obj.left), right(obj.right) { }
+[2.581s]       |                                         [01;35m[K^[m[K
+[2.581s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:251:41:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.581s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:253:13:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for destructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.581s]   253 |     virtual [01;35m[K~[m[KHorzCat<leftCols,LeftMemT,RightMemT>() { }
+[2.581s]       |             [01;35m[K^[m[K
+[2.581s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:253:13:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.581s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:267:40:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.581s]   267 |     VertCat<topRows,TopMemT,BottomMemT>[01;35m[K([m[Kconst TopMemT &t, const BottomMemT &b) : top(t), bottom(b) { }
+[2.581s]       |                                        [01;35m[K^[m[K
+[2.581s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:267:40:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.582s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:268:40:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.582s]   268 |     VertCat<topRows,TopMemT,BottomMemT>[01;35m[K([m[Kconst VertCat<topRows,TopMemT,BottomMemT> &obj) : top(obj.top), bottom(obj.bottom) { }
+[2.582s]       |                                        [01;35m[K^[m[K
+[2.582s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:268:40:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.582s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:270:13:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for destructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.582s]   270 |     virtual [01;35m[K~[m[KVertCat<topRows,TopMemT,BottomMemT>() { }
+[2.582s]       |             [01;35m[K^[m[K
+[2.582s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:270:13:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.582s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:76:27:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.582s]    76 |     Matrix<rows,cols,MemT>[01;35m[K([m[K) { }
+[2.582s]       |                           [01;35m[K^[m[K
+[2.583s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:76:27:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.583s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:77:28:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.583s]    77 |     Matrix<rows,cols,MemT>([01;35m[KMemT[m[K &d) : delegate(d) { }
+[2.583s]       |                            [01;35m[K^~~~[m[K
+[2.583s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:77:28:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.583s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:78:27:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.583s]    78 |     Matrix<rows,cols,MemT>[01;35m[K([m[Ktypename MemT::elem_t arr[rows][cols]) { *this = arr; }
+[2.583s]       |                           [01;35m[K^[m[K
+[2.583s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:78:27:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[2.583s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:82:27:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[2.583s]    82 |     Matrix<rows,cols,MemT>[01;35m[K([m[Kconst Matrix<rows,cols,opMemT> &obj) { *this = obj; }
+[2.583s]       |                           [01;35m[K^[m[K
+[2.583s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:82:27:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[17.733s] [ 83%] [1m[32mLinking CXX shared library libstate_estimation.so[0m
+[18.669s] [ 83%] Built target state_estimation
+[18.701s] [ 91%] [32mBuilding CXX object CMakeFiles/state_estimation_node.dir/src/state_estimation_node.cpp.o[0m
+[19.060s] In file included from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/utils/urdf_loader.h:32[m[K,
+[19.060s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:36[m[K,
+[19.060s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/src/state_estimation_node.cpp:28[m[K:
+[19.060s] [01m[K/opt/ros/lyrical/include/urdf/urdf/model.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include urdf/model.hpp instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+[19.060s]    35 | #[01;35m[Kwarning[m[K \
+[19.060s]       |  [01;35m[K^~~~~~~[m[K
+[19.082s] In file included from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:47[m[K:
+[19.082s] [01m[K/opt/ros/lyrical/include/tf2_ros/tf2_ros/transform_broadcaster.h:41:4:[m[K [01;35m[Kwarning: [m[K#warning TRANSFORM_BROADCASTER_HEADER_DEPRECATION [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+[19.083s]    41 |   #[01;35m[Kwarning[m[K TRANSFORM_BROADCASTER_HEADER_DEPRECATION
+[19.083s]       |    [01;35m[K^~~~~~~[m[K
+[21.144s] In file included from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:30[m[K,
+[21.144s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/geometry/geometry.h:26[m[K,
+[21.144s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/quadruped_base/quadruped_base.h:31[m[K,
+[21.144s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/odometry/odometry.h:29[m[K,
+[21.145s]                  from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/include/state_estimation.h:35[m[K:
+[21.145s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:97:20:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.145s]    97 |     Reference<MemT>[01;35m[K([m[Kconst MemT &obj, int rowOff, int colOff) : parent(obj), rowOffset(rowOff), colOffset(colOff) { }
+[21.145s]       |                    [01;35m[K^[m[K
+[21.145s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:97:20:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.146s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:98:20:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.146s]    98 |     Reference<MemT>[01;35m[K([m[Kconst Reference<MemT> &obj) : parent(obj.parent), rowOffset(obj.rowOffset), colOffset(obj.colOffset) { }
+[21.146s]       |                    [01;35m[K^[m[K
+[21.146s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:98:20:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.146s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:215:16:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.146s]   215 |     Minor<MemT>[01;35m[K([m[Kconst MemT &obj, int row, int col) : parent(obj), i(row), j(col) { }
+[21.146s]       |                [01;35m[K^[m[K
+[21.146s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:215:16:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.147s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:233:16:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.147s]   233 |     Trans<MemT>[01;35m[K([m[Kconst MemT &obj) : parent(obj) { }
+[21.147s]       |                [01;35m[K^[m[K
+[21.147s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:233:16:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.147s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:234:16:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.147s]   234 |     Trans<MemT>[01;35m[K([m[Kconst Trans<MemT> &obj) : parent(obj.parent) { }
+[21.147s]       |                [01;35m[K^[m[K
+[21.147s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:234:16:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.147s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:250:41:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.147s]   250 |     HorzCat<leftCols,LeftMemT,RightMemT>[01;35m[K([m[Kconst LeftMemT &l, const RightMemT &r) : left(l), right(r) { }
+[21.148s]       |                                         [01;35m[K^[m[K
+[21.148s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:250:41:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.148s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:251:41:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.148s]   251 |     HorzCat<leftCols,LeftMemT,RightMemT>[01;35m[K([m[Kconst HorzCat<leftCols,LeftMemT,RightMemT> &obj) : left(obj.left), right(obj.right) { }
+[21.148s]       |                                         [01;35m[K^[m[K
+[21.148s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:251:41:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.148s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:253:13:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for destructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.148s]   253 |     virtual [01;35m[K~[m[KHorzCat<leftCols,LeftMemT,RightMemT>() { }
+[21.148s]       |             [01;35m[K^[m[K
+[21.148s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:253:13:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.149s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:267:40:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.149s]   267 |     VertCat<topRows,TopMemT,BottomMemT>[01;35m[K([m[Kconst TopMemT &t, const BottomMemT &b) : top(t), bottom(b) { }
+[21.149s]       |                                        [01;35m[K^[m[K
+[21.149s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:267:40:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.149s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:268:40:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.149s]   268 |     VertCat<topRows,TopMemT,BottomMemT>[01;35m[K([m[Kconst VertCat<topRows,TopMemT,BottomMemT> &obj) : top(obj.top), bottom(obj.bottom) { }
+[21.149s]       |                                        [01;35m[K^[m[K
+[21.149s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:268:40:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.149s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:270:13:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for destructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.150s]   270 |     virtual [01;35m[K~[m[KVertCat<topRows,TopMemT,BottomMemT>() { }
+[21.150s]       |             [01;35m[K^[m[K
+[21.150s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/memory_delegate.h:270:13:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.150s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:76:27:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.150s]    76 |     Matrix<rows,cols,MemT>[01;35m[K([m[K) { }
+[21.150s]       |                           [01;35m[K^[m[K
+[21.150s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:76:27:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.150s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:77:28:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.150s]    77 |     Matrix<rows,cols,MemT>([01;35m[KMemT[m[K &d) : delegate(d) { }
+[21.150s]       |                            [01;35m[K^~~~[m[K
+[21.151s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:77:28:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.151s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:78:27:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.151s]    78 |     Matrix<rows,cols,MemT>[01;35m[K([m[Ktypename MemT::elem_t arr[rows][cols]) { *this = arr; }
+[21.151s]       |                           [01;35m[K^[m[K
+[21.151s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:78:27:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[21.151s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:82:27:[m[K [01;35m[Kwarning: [m[Ktemplate-id not allowed for constructor in C++20 [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-template-id-cdtor-Wtemplate-id-cdtor]8;;[m[K]
+[21.151s]    82 |     Matrix<rows,cols,MemT>[01;35m[K([m[Kconst Matrix<rows,cols,opMemT> &obj) { *this = obj; }
+[21.151s]       |                           [01;35m[K^[m[K
+[21.152s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/champ_base/../champ/include/champ/bla/basic_linear_algebra.h:82:27:[m[K [01;36m[Knote: [m[Kremove the ‘[01m[K< >[m[K’
+[25.002s] [100%] [1m[32mLinking CXX executable state_estimation_node[0m
+[25.567s] [100%] Built target state_estimation_node
+[25.585s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base' returned '0': CMAKE_PREFIX_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base -- -j8 -l8
+[25.607s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base': CMAKE_PREFIX_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base
+[25.622s] -- Install configuration: ""
+[25.623s] -- Execute custom install script
+[25.624s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/config/ekf/base_to_footprint.yaml
+[25.645s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/config/ekf/footprint_to_odom.yaml
+[25.662s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/config/velocity_smoother/velocity_smoother.yaml
+[25.680s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/libquadruped_controller.so
+[25.699s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin/quadruped_controller_node
+[25.717s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/libmessage_relay.so
+[25.731s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin/message_relay_node
+[25.742s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/libstate_estimation.so
+[25.757s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/bin/state_estimation_node
+[25.777s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/champ_base/quadruped_controller_node
+[25.796s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/champ_base/message_relay_node
+[25.816s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/lib/champ_base/state_estimation_node
+[25.837s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/ament_index/resource_index/package_run_dependencies/champ_base
+[25.855s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/ament_index/resource_index/parent_prefix_path/champ_base
+[25.869s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/ament_prefix_path.sh
+[25.879s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/ament_prefix_path.dsv
+[25.892s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/path.sh
+[25.911s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/environment/path.dsv
+[25.929s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.bash
+[25.941s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.fish
+[25.952s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.sh
+[25.963s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.zsh
+[25.973s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/local_setup.dsv
+[25.983s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/package.dsv
+[25.994s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/ament_index/resource_index/packages/champ_base
+[26.005s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/ament_cmake_export_include_directories-extras.cmake
+[26.015s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/ament_cmake_export_dependencies-extras.cmake
+[26.026s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/champ_baseConfig.cmake
+[26.038s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/cmake/champ_baseConfig-version.cmake
+[26.049s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_base/share/champ_base/package.xml
+[26.062s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base' returned '0': CMAKE_PREFIX_PATH=/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ_msgs:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/champ:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description:/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_application:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/champ_base
