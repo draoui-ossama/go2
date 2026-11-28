@@ -5,6 +5,7 @@
 #include <functional>
 #include "rclcpp/rclcpp.hpp"
 #include "geometry_msgs/msg/twist.hpp"
+#include "go2_control_cpp/readkey.hpp"
 
 using namespace std::chrono_literals;
 
@@ -30,17 +31,56 @@ private:
     void publish_command()
     {
         auto msg = geometry_msgs::msg::Twist();
-
-        // Forward velocity (m/s)
-        msg.linear.x = -5;
-
-        // Lateral velocity (m/s)
-        msg.linear.y = 0.0;
-
-        // Rotation velocity (rad/s)
-        msg.angular.z = 0.0;
-
-        publisher_->publish(msg);
+        char key;
+        while (true) {
+            // msg.linear.x = 0;
+            // msg.angular.z = 0;
+            // publisher_->publish(msg);
+            key = readkey();
+            if (key == 'q') break;
+            switch (key) {
+                case 'w':
+                    if (msg.linear.x <0){
+                        msg.linear.x = 0.3;
+                    }
+                    else {
+                        msg.linear.x += 0.3;
+                    }
+                break;
+                case 'z':
+                 if (msg.linear.x >0){
+                        msg.linear.x = -0.3;
+                    }
+                    else {
+                        msg.linear.x -= 0.3;
+                    }
+                break;
+                case 'a':
+                 if (msg.angular.z <0){
+                        msg.angular.z = 0.3;
+                    }
+                    else {
+                        msg.angular.z += 0.3;
+                    }
+                break;
+                case 'd':
+                 if (msg.angular.z >0){
+                        msg.angular.z = -0.3;
+                    }
+                    else {
+                        msg.angular.z -= 0.3;
+                    }
+                break;
+                case 's':
+                    msg.linear.x = 0;
+                    msg.angular.z = 0;
+                break;
+            }
+            std::cout << "lx" << msg.linear.x <<std::endl;
+            std::cout << "az" << msg.angular.z <<std::endl;
+            publisher_->publish(msg);
+            
+        };
     }
 
     rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr
@@ -53,8 +93,7 @@ int main(int argc, char * argv[])
 {
     rclcpp::init(argc, argv);
 
-    rclcpp::spin(
-        std::make_shared<Go2Controller>());
+    rclcpp::spin(std::make_shared<Go2Controller>());
 
     rclcpp::shutdown();
 

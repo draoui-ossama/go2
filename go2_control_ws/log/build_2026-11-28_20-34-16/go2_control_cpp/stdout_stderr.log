@@ -1,0 +1,9 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/go2_controller.dir/src/readkey.cpp.o[0m
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/readkey.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Kreadkey.hpp: No such file or directory
+    1 | #include [01;31m[K<readkey.hpp>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/go2_controller.dir/build.make:93: CMakeFiles/go2_controller.dir/src/readkey.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/go2_controller.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

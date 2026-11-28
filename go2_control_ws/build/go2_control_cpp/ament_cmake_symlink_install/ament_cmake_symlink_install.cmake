@@ -322,6 +322,9 @@ message(STATUS "Execute custom install script")
 # install("TARGETS" "go2_controller" "DESTINATION" "lib/go2_control_cpp")
 include("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
+# install(DIRECTORY "include/" "DESTINATION" "include")
+ament_cmake_symlink_install_directory("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp" DIRECTORY "include/" "DESTINATION" "include")
+
 # install(FILES "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/go2_control_cpp" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 include("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp/ament_cmake_symlink_install_files_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 

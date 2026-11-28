@@ -1,0 +1,31 @@
+[0.015s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8
+[0.044s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[0.277s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.284s] -- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+[0.307s] -- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[0.312s] -- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[0.322s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.333s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.393s] -- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+[0.395s] -- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+[0.431s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.531s] -- Found geometry_msgs: 5.9.3 (/opt/ros/lyrical/share/geometry_msgs/cmake)
+[0.677s] -- Configuring done (0.6s)
+[0.691s] -- Generating done (0.0s)
+[0.719s] -- Build files have been written to: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp
+[0.762s] [ 66%] [32mBuilding CXX object CMakeFiles/go2_controller.dir/src/readkey.cpp.o[0m
+[0.762s] [ 66%] [32mBuilding CXX object CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o[0m
+[0.771s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/readkey.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Kreadkey.h: No such file or directory
+[0.771s]     1 | #include [01;31m[K<readkey.h>[m[K
+[0.771s]       |          [01;31m[K^~~~~~~~~~~[m[K
+[0.771s] compilation terminated.
+[0.771s] gmake[2]: *** [CMakeFiles/go2_controller.dir/build.make:93: CMakeFiles/go2_controller.dir/src/readkey.cpp.o] Error 1
+[0.771s] gmake[2]: *** Waiting for unfinished jobs....
+[3.201s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:[m[K In member function ‘[01m[Kvoid Go2Controller::[01;32m[Kpublish_command[m[K()[m[K’:
+[3.201s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:44:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[3.202s]    44 |             [01;31m[K}[m[K
+[3.202s]       |             [01;31m[K^[m[K
+[5.105s] gmake[2]: *** [CMakeFiles/go2_controller.dir/build.make:79: CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o] Error 1
+[5.105s] gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/go2_controller.dir/all] Error 2
+[5.105s] gmake: *** [Makefile:146: all] Error 2
+[5.108s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8

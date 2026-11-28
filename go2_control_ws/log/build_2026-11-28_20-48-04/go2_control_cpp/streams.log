@@ -1,0 +1,16 @@
+[0.096s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8
+[0.459s] [ 33%] [32mBuilding CXX object CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o[0m
+[16.877s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:[m[K In member function ‘[01m[Kvoid Go2Controller::[01;32m[Kpublish_command[m[K()[m[K’:
+[16.878s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:42:21:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[16.879s]    42 |                     [01;31m[K}[m[K
+[16.880s]       |                     [01;31m[K^[m[K
+[16.883s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:50:21:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[16.884s]    50 |                     [01;31m[K}[m[K
+[16.884s]       |                     [01;31m[K^[m[K
+[16.885s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:58:21:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[16.885s]    58 |                     [01;31m[K}[m[K
+[16.885s]       |                     [01;31m[K^[m[K
+[29.381s] gmake[2]: *** [CMakeFiles/go2_controller.dir/build.make:79: CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o] Error 1
+[29.382s] gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/go2_controller.dir/all] Error 2
+[29.385s] gmake: *** [Makefile:146: all] Error 2
+[29.400s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8

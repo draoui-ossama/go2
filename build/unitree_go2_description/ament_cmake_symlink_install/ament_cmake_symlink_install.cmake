@@ -325,6 +325,9 @@ ament_cmake_symlink_install_directory("/home/ossama/Desktop/ROBOTICS/unitree/uni
 # install(DIRECTORY "meshes" "DESTINATION" "share/unitree_go2_description")
 ament_cmake_symlink_install_directory("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/unitree_go2_description" DIRECTORY "meshes" "DESTINATION" "share/unitree_go2_description")
 
+# install(DIRECTORY "materials" "DESTINATION" "share/unitree_go2_description")
+ament_cmake_symlink_install_directory("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/unitree_go2_description" DIRECTORY "materials" "DESTINATION" "share/unitree_go2_description")
+
 # install(DIRECTORY "urdf" "DESTINATION" "share/unitree_go2_description")
 ament_cmake_symlink_install_directory("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/unitree_go2_description" DIRECTORY "urdf" "DESTINATION" "share/unitree_go2_description")
 

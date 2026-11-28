@@ -24,9 +24,9 @@
                 <geometry>
                     <mesh filename="file://$(find unitree_go2_description)/meshes/L1_4D_Lidar.dae" scale="1 1 1"/>
                 </geometry>
-                <material name="black">
+                <!-- <material name="black">
                     <color rgba="0.0 0.0 0.0 1.0"/>
-                </material>
+                </material> -->
             </collision>
         </link>
 

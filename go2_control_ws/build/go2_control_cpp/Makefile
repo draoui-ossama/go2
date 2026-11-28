@@ -234,6 +234,30 @@ src/go2_controller.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/go2_controller.dir/build.make CMakeFiles/go2_controller.dir/src/go2_controller.cpp.s
 .PHONY : src/go2_controller.cpp.s
 
+src/readkey.o: src/readkey.cpp.o
+.PHONY : src/readkey.o
+
+# target to build an object file
+src/readkey.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/go2_controller.dir/build.make CMakeFiles/go2_controller.dir/src/readkey.cpp.o
+.PHONY : src/readkey.cpp.o
+
+src/readkey.i: src/readkey.cpp.i
+.PHONY : src/readkey.i
+
+# target to preprocess a source file
+src/readkey.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/go2_controller.dir/build.make CMakeFiles/go2_controller.dir/src/readkey.cpp.i
+.PHONY : src/readkey.cpp.i
+
+src/readkey.s: src/readkey.cpp.s
+.PHONY : src/readkey.s
+
+# target to generate assembly for a file
+src/readkey.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/go2_controller.dir/build.make CMakeFiles/go2_controller.dir/src/readkey.cpp.s
+.PHONY : src/readkey.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -253,6 +277,9 @@ help:
 	@echo "... src/go2_controller.o"
 	@echo "... src/go2_controller.i"
 	@echo "... src/go2_controller.s"
+	@echo "... src/readkey.o"
+	@echo "... src/readkey.i"
+	@echo "... src/readkey.s"
 .PHONY : help
 
 

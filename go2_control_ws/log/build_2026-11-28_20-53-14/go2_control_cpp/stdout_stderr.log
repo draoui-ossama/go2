@@ -1,0 +1,446 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o[0m
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:[m[K In member function ‘[01m[Kvoid Go2Controller::[01;32m[Kpublish_command[m[K()[m[K’:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:42:21:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+   42 |                     [01;31m[K}[m[K
+      |                     [01;31m[K^[m[K
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:50:21:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+   50 |                     [01;31m[K}[m[K
+      |                     [01;31m[K^[m[K
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:32:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator<<[m[K’ (operand types are ‘[01m[K[01;32m[Kstd::basic_ostream<char>[m[K[m[K’[m[K and ‘[01m[K[01;34m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;34m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}[m[K)
+   76 |             [01;32m[Ks[m[K[01;32m[Kt[m[K[01;32m[Kd[m[K[01;32m[K:[m[K[01;32m[K:[m[K[01;32m[Kc[m[K[01;32m[Ko[m[K[01;32m[Ku[m[K[01;32m[Kt[m[K[01;32m[K [m[K[01;32m[K<[m[K[01;32m[K<[m[K[01;32m[K [m[K[01;32m[K"[m[K[01;32m[Kp[m[K[01;32m[Ko[m[K[01;32m[Ks[m[K[01;32m[K"[m[K [01;31m[K<<[m[K [01;34m[Km[m[K[01;34m[Ks[m[K[01;34m[Kg[m[K[01;34m[K.[m[K[01;34m[Kl[m[K[01;34m[Ki[m[K[01;34m[Kn[m[K[01;34m[Ke[m[K[01;34m[Ka[m[K[01;34m[Kr[m[K <<std::endl;
+      |             [01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K[01;32m[K~[m[K [01;31m[K^~[m[K [01;34m[K~[m[K[01;34m[K~[m[K[01;34m[K~[m[K[01;34m[K~[m[K[01;34m[K~[m[K[01;34m[K~[m[K[01;34m[K~[m[K[01;34m[K~[m[K[01;34m[K~[m[K[01;34m[K~[m[K
+      |                       [01;32m[K|[m[K               [01;34m[K|[m[K
+      |                       [01;32m[K|[m[K               [01;34m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type {aka geometry_msgs::msg::Vector3_<std::allocator<void> >}[m[K
+      |                       [01;32m[Kstd::basic_ostream<char>[m[K
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:32:[m[K [01;36m[Knote: [m[Kthere are 58 candidates
+   76 |             [01;36m[Kstd::cout << "pos" << msg.linear[m[K <<std::endl;
+      |             [01;36m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/15/ostream:42[m[K,
+                 from [01m[K/usr/include/c++/15/istream:43[m[K,
+                 from [01m[K/usr/include/c++/15/sstream:42[m[K,
+                 from [01m[K/usr/include/c++/15/chrono:51[m[K,
+                 from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:2[m[K:
+[01m[K/usr/include/c++/15/bits/ostream.h:116:7:[m[K [01;36m[Knote: [m[Kcandidate 1: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(__ostream_type& (*)(__ostream_type&)) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  116 |       [01;36m[Koperator[m[K<<(__ostream_type& (*__pf)(__ostream_type&))
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:116:36:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kstd::basic_ostream<char>::__ostream_type& (*)(std::basic_ostream<char>::__ostream_type&)[m[K’ {aka ‘[01m[K[01;34m[Kstd::basic_ostream<char>& (*)(std::basic_ostream<char>&)[m[K’}
+  116 |       operator<<([01;36m[K__ostream_type& (*__pf)(__ostream_type&)[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:125:7:[m[K [01;36m[Knote: [m[Kcandidate 2: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(__ios_type& (*)(__ios_type&)) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>; __ios_type = std::basic_ios<char>][m[K[m[K’
+  125 |       [01;36m[Koperator[m[K<<(__ios_type& (*__pf)(__ios_type&))
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:125:32:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kstd::basic_ostream<char>::__ios_type& (*)(std::basic_ostream<char>::__ios_type&)[m[K’ {aka ‘[01m[K[01;34m[Kstd::basic_ios<char>& (*)(std::basic_ios<char>&)[m[K’}
+  125 |       operator<<([01;36m[K__ios_type& (*__pf)(__ios_type&)[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:135:7:[m[K [01;36m[Knote: [m[Kcandidate 3: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(std::ios_base& (*)(std::ios_base&)) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  135 |       [01;36m[Koperator[m[K<<(ios_base& (*__pf) (ios_base&))
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:135:30:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kstd::ios_base& (*)(std::ios_base&)[m[K[m[K’
+  135 |       operator<<([01;36m[Kios_base& (*__pf) (ios_base&)[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:174:7:[m[K [01;36m[Knote: [m[Kcandidate 4: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(long int) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  174 |       [01;36m[Koperator[m[K<<(long __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:174:23:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Klong int[m[K[m[K’
+  174 |       operator<<([01;36m[Klong __n[m[K)
+      |                  [01;36m[K~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:178:7:[m[K [01;36m[Knote: [m[Kcandidate 5: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(long unsigned int) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  178 |       [01;36m[Koperator[m[K<<(unsigned long __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:178:32:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Klong unsigned int[m[K[m[K’
+  178 |       operator<<([01;36m[Kunsigned long __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:182:7:[m[K [01;36m[Knote: [m[Kcandidate 6: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(bool) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  182 |       [01;36m[Koperator[m[K<<(bool __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:182:23:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kbool[m[K[m[K’
+  182 |       operator<<([01;36m[Kbool __n[m[K)
+      |                  [01;36m[K~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/15/ostream:294[m[K:
+[01m[K/usr/include/c++/15/bits/ostream.tcc:100:5:[m[K [01;36m[Knote: [m[Kcandidate 7: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(short int) [35m[K[with _CharT = char; _Traits = std::char_traits<char>][m[K[m[K’
+  100 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.tcc:101:22:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kshort int[m[K[m[K’
+  101 |     operator<<([01;36m[Kshort __n[m[K)
+      |                [01;36m[K~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:189:7:[m[K [01;36m[Knote: [m[Kcandidate 8: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(short unsigned int) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  189 |       [01;36m[Koperator[m[K<<(unsigned short __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:189:33:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kshort unsigned int[m[K[m[K’
+  189 |       operator<<([01;36m[Kunsigned short __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.tcc:114:5:[m[K [01;36m[Knote: [m[Kcandidate 9: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(int) [35m[K[with _CharT = char; _Traits = std::char_traits<char>][m[K[m[K’
+  114 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.tcc:115:20:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kint[m[K[m[K’
+  115 |     operator<<([01;36m[Kint __n[m[K)
+      |                [01;36m[K~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:200:7:[m[K [01;36m[Knote: [m[Kcandidate 10: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(unsigned int) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  200 |       [01;36m[Koperator[m[K<<(unsigned int __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:200:31:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kunsigned int[m[K[m[K’
+  200 |       operator<<([01;36m[Kunsigned int __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:211:7:[m[K [01;36m[Knote: [m[Kcandidate 11: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(long long int) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  211 |       [01;36m[Koperator[m[K<<(long long __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:211:28:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Klong long int[m[K[m[K’
+  211 |       operator<<([01;36m[Klong long __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:215:7:[m[K [01;36m[Knote: [m[Kcandidate 12: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(long long unsigned int) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  215 |       [01;36m[Koperator[m[K<<(unsigned long long __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:215:37:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Klong long unsigned int[m[K[m[K’
+  215 |       operator<<([01;36m[Kunsigned long long __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:231:7:[m[K [01;36m[Knote: [m[Kcandidate 13: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(double) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  231 |       [01;36m[Koperator[m[K<<(double __f)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:231:25:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kdouble[m[K[m[K’
+  231 |       operator<<([01;36m[Kdouble __f[m[K)
+      |                  [01;36m[K~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:235:7:[m[K [01;36m[Knote: [m[Kcandidate 14: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(float) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  235 |       [01;36m[Koperator[m[K<<(float __f)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:235:24:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kfloat[m[K[m[K’
+  235 |       operator<<([01;36m[Kfloat __f[m[K)
+      |                  [01;36m[K~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:243:7:[m[K [01;36m[Knote: [m[Kcandidate 15: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(long double) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  243 |       [01;36m[Koperator[m[K<<(long double __f)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:243:30:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Klong double[m[K[m[K’
+  243 |       operator<<([01;36m[Klong double __f[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:301:7:[m[K [01;36m[Knote: [m[Kcandidate 16: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(const void*) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>][m[K[m[K’
+  301 |       [01;36m[Koperator[m[K<<(const void* __p)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:301:30:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kconst void*[m[K[m[K’
+  301 |       operator<<([01;36m[Kconst void* __p[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:306:7:[m[K [01;36m[Knote: [m[Kcandidate 17: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(std::nullptr_t) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __ostream_type = std::basic_ostream<char>; std::nullptr_t = std::nullptr_t][m[K[m[K’
+  306 |       [01;36m[Koperator[m[K<<(nullptr_t)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:306:18:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kstd::nullptr_t[m[K[m[K’
+  306 |       operator<<([01;36m[Knullptr_t[m[K)
+      |                  [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.tcc:128:5:[m[K [01;36m[Knote: [m[Kcandidate 18: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::[01;32m[Koperator<<[m[K(__streambuf_type*) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; __streambuf_type = std::basic_streambuf<char>][m[K[m[K’
+  128 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.tcc:129:34:[m[K [01;36m[Knote: [m[Kno known conversion for argument 1 from ‘[01m[K[01;32m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[K[01;32m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} to ‘[01m[K[01;34m[Kstd::basic_ostream<char>::__streambuf_type*[m[K’ {aka ‘[01m[K[01;34m[Kstd::basic_streambuf<char>*[m[K’}
+  129 |     operator<<([01;36m[K__streambuf_type* __sbin[m[K)
+      |                [01;36m[K~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/usr/include/c++/15/bits/basic_string.h:51[m[K,
+                 from [01m[K/usr/include/c++/15/string:56[m[K,
+                 from [01m[K/usr/include/c++/15/bits/locale_classes.h:42[m[K,
+                 from [01m[K/usr/include/c++/15/bits/ios_base.h:43[m[K,
+                 from [01m[K/usr/include/c++/15/ios:46[m[K,
+                 from [01m[K/usr/include/c++/15/istream:42[m[K:
+[01m[K/usr/include/c++/15/string_view:767:5:[m[K [01;36m[Knote: [m[Kcandidate 19: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, basic_string_view<_CharT, _Traits>)[m[K’
+  767 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/string_view:767:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’ is not derived from ‘[01m[Kstd::basic_string_view<_CharT, _Traits>[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/basic_string.h:4365:5:[m[K [01;36m[Knote: [m[Kcandidate 20: ‘[01m[Ktemplate<class _CharT, class _Traits, class _Alloc> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, const __cxx11::basic_string<_CharT, _Traits, _Alloc>&)[m[K’
+ 4365 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/basic_string.h:4365:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} is not derived from ‘[01m[Kconst std::__cxx11::basic_string<_CharT, _Traits, _Alloc>[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/c++/15/bits/memory_resource.h:40[m[K,
+                 from [01m[K/usr/include/c++/15/string:72[m[K:
+[01m[K/usr/include/c++/15/cstddef:130:5:[m[K [01;36m[Knote: [m[Kcandidate 21: ‘[01m[Ktemplate<class _IntegerType> constexpr std::__byte_op_t<_IntegerType> std::[01;32m[Koperator<<[m[K(byte, _IntegerType)[m[K’
+  130 |     [01;36m[Koperator[m[K<<(byte __b, _IntegerType __shift) noexcept
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/cstddef:130:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:23:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::operator<< <char_traits<char> >(std::cout, ((const char*)"pos"))[m[K’ (type ‘[01m[Kstd::basic_ostream<char>[m[K’) to type ‘[01m[Kstd::byte[m[K’
+   76 |             [01;36m[Kstd::cout << "pos"[m[K << msg.linear <<std::endl;
+      |             [01;36m[K~~~~~~~~~~^~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/15/bits/ios_base.h:48[m[K:
+[01m[K/usr/include/c++/15/system_error:341:5:[m[K [01;36m[Knote: [m[Kcandidate 22: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, const error_code&)[m[K’
+  341 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, const error_code& __e)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/system_error:341:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kconst std::error_code&[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:626:5:[m[K [01;36m[Knote: [m[Kcandidate 23: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, _CharT)[m[K’
+  626 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, _CharT __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:626:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  deduced conflicting types for parameter ‘[01m[K_CharT[m[K’ (‘[01m[Kchar[m[K’ and ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’)
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:636:5:[m[K [01;36m[Knote: [m[Kcandidate 24: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, char)[m[K’
+  636 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, char __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:636:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kchar[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:642:5:[m[K [01;36m[Knote: [m[Kcandidate 25: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, char)[m[K’
+  642 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, char __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:642:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kchar[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:653:5:[m[K [01;36m[Knote: [m[Kcandidate 26: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, signed char)[m[K’
+  653 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, signed char __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:653:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Ksigned char[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:658:5:[m[K [01;36m[Knote: [m[Kcandidate 27: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, unsigned char)[m[K’
+  658 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, unsigned char __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:658:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kunsigned char[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:667:5:[m[K [01;36m[Knote: [m[Kcandidate 28: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, wchar_t)[m[K’ (deleted)
+  667 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>&, wchar_t) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:667:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kwchar_t[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:672:5:[m[K [01;36m[Knote: [m[Kcandidate 29: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, char8_t)[m[K’ (deleted)
+  672 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>&, char8_t) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:672:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kchar8_t[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:677:5:[m[K [01;36m[Knote: [m[Kcandidate 30: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, char16_t)[m[K’ (deleted)
+  677 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>&, char16_t) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:677:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kchar16_t[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:681:5:[m[K [01;36m[Knote: [m[Kcandidate 31: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, char32_t)[m[K’ (deleted)
+  681 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>&, char32_t) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:681:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kchar32_t[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:687:5:[m[K [01;36m[Knote: [m[Kcandidate 32: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<wchar_t, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<wchar_t, _Traits>&, char8_t)[m[K’ (deleted)
+  687 |     [01;36m[Koperator[m[K<<(basic_ostream<wchar_t, _Traits>&, char8_t) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:687:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kwchar_t[m[K’ and ‘[01m[Kchar[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:692:5:[m[K [01;36m[Knote: [m[Kcandidate 33: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<wchar_t, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<wchar_t, _Traits>&, char16_t)[m[K’ (deleted)
+  692 |     [01;36m[Koperator[m[K<<(basic_ostream<wchar_t, _Traits>&, char16_t) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:692:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kwchar_t[m[K’ and ‘[01m[Kchar[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:696:5:[m[K [01;36m[Knote: [m[Kcandidate 34: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<wchar_t, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<wchar_t, _Traits>&, char32_t)[m[K’ (deleted)
+  696 |     [01;36m[Koperator[m[K<<(basic_ostream<wchar_t, _Traits>&, char32_t) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:696:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kwchar_t[m[K’ and ‘[01m[Kchar[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:717:5:[m[K [01;36m[Knote: [m[Kcandidate 35: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, const _CharT*)[m[K’
+  717 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, const _CharT* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:717:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst _CharT*[m[K’ and ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.tcc:311:5:[m[K [01;36m[Knote: [m[Kcandidate 36: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, const char*)[m[K’
+  311 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, const char* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.tcc:311:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kconst char*[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:734:5:[m[K [01;36m[Knote: [m[Kcandidate 37: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, const char*)[m[K’
+  734 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const char* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:734:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kconst char*[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:747:5:[m[K [01;36m[Knote: [m[Kcandidate 38: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, const signed char*)[m[K’
+  747 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const signed char* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:747:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kconst signed char*[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:752:5:[m[K [01;36m[Knote: [m[Kcandidate 39: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, const unsigned char*)[m[K’
+  752 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const unsigned char* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:752:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kconst unsigned char*[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:761:5:[m[K [01;36m[Knote: [m[Kcandidate 40: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, const wchar_t*)[m[K’ (deleted)
+  761 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>&, const wchar_t*) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:761:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kconst wchar_t*[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:766:5:[m[K [01;36m[Knote: [m[Kcandidate 41: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, const char8_t*)[m[K’ (deleted)
+  766 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>&, const char8_t*) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:766:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kconst char8_t*[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:771:5:[m[K [01;36m[Knote: [m[Kcandidate 42: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, const char16_t*)[m[K’ (deleted)
+  771 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>&, const char16_t*) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:771:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kconst char16_t*[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:775:5:[m[K [01;36m[Knote: [m[Kcandidate 43: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<char, _Traits>&, const char32_t*)[m[K’ (deleted)
+  775 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>&, const char32_t*) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:775:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kconst char32_t*[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:781:5:[m[K [01;36m[Knote: [m[Kcandidate 44: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<wchar_t, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<wchar_t, _Traits>&, const char8_t*)[m[K’ (deleted)
+  781 |     [01;36m[Koperator[m[K<<(basic_ostream<wchar_t, _Traits>&, const char8_t*) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:781:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kwchar_t[m[K’ and ‘[01m[Kchar[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:786:5:[m[K [01;36m[Knote: [m[Kcandidate 45: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<wchar_t, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<wchar_t, _Traits>&, const char16_t*)[m[K’ (deleted)
+  786 |     [01;36m[Koperator[m[K<<(basic_ostream<wchar_t, _Traits>&, const char16_t*) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:786:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kwchar_t[m[K’ and ‘[01m[Kchar[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:790:5:[m[K [01;36m[Knote: [m[Kcandidate 46: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<wchar_t, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<wchar_t, _Traits>&, const char32_t*)[m[K’ (deleted)
+  790 |     [01;36m[Koperator[m[K<<(basic_ostream<wchar_t, _Traits>&, const char32_t*) = delete;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:790:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kwchar_t[m[K’ and ‘[01m[Kchar[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:836:5:[m[K [01;36m[Knote: [m[Kcandidate 47: ‘[01m[Ktemplate<class _Ostream, class _Tp> _Ostream&& std::[01;32m[Koperator<<[m[K(_Ostream&&, const _Tp&)[m[K’
+  836 |     [01;36m[Koperator[m[K<<(_Ostream&& __os, const _Tp& __x)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:836:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+/usr/include/c++/15/bits/ostream.h: In substitution of ‘[01m[Ktemplate<class _Ostream, class _Tp> _Ostream&& std::[01;32m[Koperator<<[m[K(_Ostream&&, const _Tp&) [35m[K[with _Ostream = std::basic_ostream<char>&; _Tp = geometry_msgs::msg::Vector3_<std::allocator<void> >][m[K[m[K’:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K   required from here
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:836:5:[m[K [01;31m[Kerror: [m[Ktemplate constraint failure for ‘[01m[Ktemplate<class _Os, class _Tp>  requires (__derived_from_ios_base<_Os>) && requires(_Os& __os, const _Tp& __t) {__os << __t;} using std::__rvalue_stream_insertion_t = _Os&&[m[K’
+  836 |     [01;31m[Koperator[m[K<<(_Ostream&& __os, const _Tp& __x)
+      |     [01;31m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:836:5:[m[K [01;36m[Knote: [m[Kconstraints not satisfied
+/usr/include/c++/15/bits/ostream.h: In substitution of ‘[01m[Ktemplate<class _Os, class _Tp>  requires (__derived_from_ios_base<_Os>) && requires(_Os& __os, const _Tp& __t) {__os << __t;} using std::__rvalue_stream_insertion_t = _Os&& [35m[K[with _Os = std::basic_ostream<char>&; _Tp = geometry_msgs::msg::Vector3_<std::allocator<void> >][m[K[m[K’:
+[01m[K/usr/include/c++/15/bits/ostream.h:836:5:[m[K   required by substitution of ‘[01m[Ktemplate<class _Ostream, class _Tp> _Ostream&& std::[01;32m[Koperator<<[m[K(_Ostream&&, const _Tp&) [35m[K[with _Ostream = std::basic_ostream<char>&; _Tp = geometry_msgs::msg::Vector3_<std::allocator<void> >][m[K[m[K’
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K   required from here
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/ostream.h:803:13:[m[K   required for the satisfaction of ‘[01m[K__derived_from_ios_base<_Os>[m[K’ [with _Os = std::basic_ostream<char, std::char_traits<char> >&]
+[01m[K/usr/include/c++/15/bits/ostream.h:803:39:[m[K [01;36m[Knote: [m[Kthe expression ‘[01m[Kis_class_v<_Tp> [with _Tp = std::basic_ostream<char, std::char_traits<char> >&][m[K’ evaluated to ‘[01m[Kfalse[m[K’
+  803 |     concept __derived_from_ios_base = [01;36m[Kis_class_v<_Tp>[m[K
+      |                                       [01;36m[K^~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/15/bits/shared_ptr_base.h:59[m[K,
+                 from [01m[K/usr/include/c++/15/bits/shared_ptr.h:53[m[K,
+                 from [01m[K/usr/include/c++/15/chrono:55[m[K:
+[01m[K/usr/include/c++/15/bits/unique_ptr.h:1156:5:[m[K [01;36m[Knote: [m[Kcandidate 48: ‘[01m[Ktemplate<class _CharT, class _Traits, class _Tp, class _Dp> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, const unique_ptr<_Up, _Ep>&) requires requires{std::operator<<::__os << std::operator<<::__p->get();}[m[K’
+ 1156 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/unique_ptr.h:1156:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} is not derived from ‘[01m[Kconst std::unique_ptr<_Up, _Ep>[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/shared_ptr.h:70:5:[m[K [01;36m[Knote: [m[Kcandidate 49: ‘[01m[Ktemplate<class _Ch, class _Tr, class _Tp, __gnu_cxx::_Lock_policy _Lp> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, const __shared_ptr<_Tp, _Lp>&)[m[K’
+   70 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_Ch, _Tr>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/bits/shared_ptr.h:70:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} is not derived from ‘[01m[Kconst std::__shared_ptr<_Tp, _Lp>[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/c++/15/bits/chrono_io.h:40[m[K,
+                 from [01m[K/usr/include/c++/15/chrono:3378[m[K:
+[01m[K/usr/include/c++/15/iomanip:89:5:[m[K [01;36m[Knote: [m[Kcandidate 50: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, _Resetiosflags)[m[K’
+   89 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Resetiosflags __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:89:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kstd::_Resetiosflags[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:119:5:[m[K [01;36m[Knote: [m[Kcandidate 51: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, _Setiosflags)[m[K’
+  119 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setiosflags __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:119:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kstd::_Setiosflags[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:153:5:[m[K [01;36m[Knote: [m[Kcandidate 52: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, _Setbase)[m[K’
+  153 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setbase __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:153:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kstd::_Setbase[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:190:5:[m[K [01;36m[Knote: [m[Kcandidate 53: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, _Setfill<_CharT>)[m[K’
+  190 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setfill<_CharT> __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:190:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’ is not derived from ‘[01m[Kstd::_Setfill<_CharT>[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:220:5:[m[K [01;36m[Knote: [m[Kcandidate 54: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, _Setprecision)[m[K’
+  220 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setprecision __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:220:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kstd::_Setprecision[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:250:5:[m[K [01;36m[Knote: [m[Kcandidate 55: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, _Setw)[m[K’
+  250 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setw __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:250:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kstd::_Setw[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:323:5:[m[K [01;36m[Knote: [m[Kcandidate 56: ‘[01m[Ktemplate<class _CharT, class _Traits, class _MoneyT> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, _Put_money<_MoneyT>)[m[K’
+  323 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Put_money<_MoneyT> __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:323:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’ is not derived from ‘[01m[Kstd::_Put_money<_MoneyT>[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:375:5:[m[K [01;36m[Knote: [m[Kcandidate 57: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, _Put_time<_CharT>)[m[K’
+  375 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Put_time<_CharT> __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/iomanip:375:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’ is not derived from ‘[01m[Kstd::_Put_time<_CharT>[m[K’
+   76 |             std::cout << "pos" << msg.[01;36m[Klinear[m[K <<std::endl;
+      |                                       [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/lyrical/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:22[m[K,
+                 from [01m[K/opt/ros/lyrical/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/lyrical/include/rclcpp/rclcpp/rclcpp.hpp:174[m[K,
+                 from [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:6[m[K:
+[01m[K/usr/include/c++/15/thread:107:5:[m[K [01;36m[Knote: [m[Kcandidate 58: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::[01;32m[Koperator<<[m[K(basic_ostream<_CharT, _Traits>&, thread::id)[m[K’
+  107 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, thread::id __id)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/15/thread:107:5:[m[K [01;36m[Knote: [m[Ktemplate argument deduction/substitution failed:
+[01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/go2_controller.cpp:76:39:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kmsg.geometry_msgs::msg::Twist_<std::allocator<void> >::linear[m[K’ (type ‘[01m[Kgeometry_msgs::msg::Twist_<std::allocator<void> >::_linear_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’}) to type ‘[01m[Kstd::thread::id[m[K’
+   76 |             std::cout << "pos" << [01;36m[Kmsg.linear[m[K <<std::endl;
+      |                                   [01;36m[K~~~~^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/go2_controller.dir/build.make:79: CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/go2_controller.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

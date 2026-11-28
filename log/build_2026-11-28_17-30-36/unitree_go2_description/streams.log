@@ -1,0 +1,120 @@
+[0.046s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description -- -j8 -l8
+[0.091s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.091s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.091s]   CMake.
+[0.091s] 
+[0.091s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.091s]   to tell CMake that the project requires at least <min> but has been updated
+[0.091s]   to work with policies introduced by <max> or earlier.
+[0.092s] 
+[0.092s] [0m
+[0.110s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[0.465s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.606s] -- Configuring done (0.5s)
+[0.612s] -- Generating done (0.0s)
+[0.613s] -- Build files have been written to: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description
+[0.635s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description -- -j8 -l8
+[0.635s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description
+[0.643s] -- Install configuration: ""
+[0.643s] -- Execute custom install script
+[0.644s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/worlds/default.sdf
+[0.644s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/worlds/warehouse.sdf
+[0.644s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/Crates.dae
+[0.644s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/Depot.dae
+[0.644s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/L1_4D_Lidar.dae
+[0.644s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/VLP16_base_1.dae
+[0.644s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/VLP16_base_2.dae
+[0.645s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/VLP16_scan.dae
+[0.645s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/calf.dae
+[0.645s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/calf_mirror.dae
+[0.645s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/foot.dae
+[0.645s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/hip.dae
+[0.645s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/hokuyo.dae
+[0.645s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/thigh.dae
+[0.645s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/thigh_mirror.dae
+[0.645s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/meshes/trunk.dae
+[0.646s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/scripts/model.material
+[0.654s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/BOXSET_Albedo.png
+[0.663s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/BOXSET_Emissive.png
+[0.672s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/BOXSET_Metalness.png
+[0.680s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/BOXSET_Normal.png
+[0.692s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/BOXSET_Roughness.png
+[0.701s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Crates_Crates_BaseColor.png
+[0.711s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Crates_Crates_Normal.png
+[0.720s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Crates_Crates_Roughness.png
+[0.728s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/DepotLightmap.png
+[0.737s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FANS_Albedo.png
+[0.746s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FANS_Metalness.png
+[0.755s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FANS_Normal.png
+[0.764s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FANS_Roughness.png
+[0.772s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FLOOR_Albedo.png
+[0.781s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FLOOR_Metalness.png
+[0.792s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FLOOR_Normal.png
+[0.802s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FLOOR_Roughness.png
+[0.812s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FanBack_FanBack_BaseColor.png
+[0.820s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FireAlarmPole_Albedo.png
+[0.830s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FireAlarmPole_Metalness.png
+[0.841s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FireAlarmPole_Normal.png
+[0.851s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FireAlarmPole_Roughness.png
+[0.861s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FireAlarm_Albedo.png
+[0.870s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FireAlarm_Metalness.png
+[0.878s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FireAlarm_Normal.png
+[0.890s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/FireAlarm_Roughness.png
+[0.900s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Forklift_Forklift_BaseColor.png
+[0.910s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Forklift_Forklift_Metallic.png
+[0.920s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Forklift_Forklift_Normal.png
+[0.929s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Forklift_Forklift_Roughness.png
+[0.938s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/INTERCOM_Albedo.png
+[0.947s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/INTERCOM_Emissive.png
+[0.956s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/INTERCOM_Metalness.png
+[0.965s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/INTERCOM_Normal.png
+[0.974s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/INTERCOM_Roughness.png
+[0.984s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/PILLERS_Albedo.png
+[0.995s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/PILLERS_Metalness.png
+[1.007s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/PILLERS_Normal.png
+[1.016s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/PILLERS_Roughness.png
+[1.025s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Pipes_Albedo.png
+[1.036s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Pipes_Metalness.png
+[1.052s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Pipes_Normal.png
+[1.064s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Pipes_Roughness.png
+[1.074s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/ROOF_Albedo.png
+[1.086s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/ROOF_Emissive.png
+[1.098s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/ROOF_Metalness.png
+[1.111s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/ROOF_Normal.png
+[1.126s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/ROOF_Roughness.png
+[1.140s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/STAIRS_Albedo.png
+[1.151s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/STAIRS_Metalness.png
+[1.162s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/STAIRS_Normal.png
+[1.172s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/STAIRS_Roughness.png
+[1.182s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/WALLS_Albedo.png
+[1.194s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/WALLS_Metalness.png
+[1.205s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/WALLS_Normal.png
+[1.220s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/WALLS_Roughness.png
+[1.230s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Window_WINDOW_BaseColor.png
+[1.240s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Window_WINDOW_Metallic.png
+[1.251s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/materials/textures/Window_WINDOW_Roughness.png
+[1.262s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/const.xacro
+[1.262s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/leg.xacro
+[1.263s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/lidar_4D_lidar.xacro
+[1.263s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/materials.xacro
+[1.263s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/realsense_d455.xacro
+[1.264s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/unitree_go2_gazebo.xacro
+[1.264s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/unitree_go2_robot.xacro
+[1.264s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/urdf/velodyne.xacro
+[1.264s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/ament_index/resource_index/package_run_dependencies/unitree_go2_description
+[1.264s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/ament_index/resource_index/parent_prefix_path/unitree_go2_description
+[1.264s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/environment/ament_prefix_path.sh
+[1.265s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/environment/ament_prefix_path.dsv
+[1.265s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/environment/path.sh
+[1.266s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/environment/path.dsv
+[1.266s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.bash
+[1.266s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.fish
+[1.267s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.sh
+[1.267s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.zsh
+[1.267s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/local_setup.dsv
+[1.268s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/package.dsv
+[1.275s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/ament_index/resource_index/packages/unitree_go2_description
+[1.275s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/cmake/unitree_go2_descriptionConfig.cmake
+[1.275s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/cmake/unitree_go2_descriptionConfig-version.cmake
+[1.275s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/install/unitree_go2_description/share/unitree_go2_description/package.xml
+[1.278s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/unitree_go2_description

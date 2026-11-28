@@ -1,0 +1,27 @@
+[0.062s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8
+[0.454s] [ 33%] [32mBuilding CXX object CMakeFiles/go2_controller.dir/src/readkey.cpp.o[0m
+[2.353s] [ 66%] [1m[32mLinking CXX executable go2_controller[0m
+[2.954s] [100%] Built target go2_controller
+[2.998s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8
+[3.019s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp
+[3.036s] -- Install configuration: ""
+[3.037s] -- Execute custom install script
+[3.038s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/lib/go2_control_cpp/go2_controller
+[3.039s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/include/go2_control_cpp/readkey.hpp
+[3.072s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/ament_index/resource_index/package_run_dependencies/go2_control_cpp
+[3.072s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/ament_index/resource_index/parent_prefix_path/go2_control_cpp
+[3.072s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/environment/ament_prefix_path.sh
+[3.075s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/environment/ament_prefix_path.dsv
+[3.075s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/environment/path.sh
+[3.078s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/environment/path.dsv
+[3.079s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.bash
+[3.080s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.fish
+[3.081s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.sh
+[3.082s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.zsh
+[3.083s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/local_setup.dsv
+[3.084s] -- Symlinking: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/package.dsv
+[3.140s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/ament_index/resource_index/packages/go2_control_cpp
+[3.142s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/cmake/go2_control_cppConfig.cmake
+[3.142s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/cmake/go2_control_cppConfig-version.cmake
+[3.146s] -- Up-to-date symlink: /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/install/go2_control_cpp/share/go2_control_cpp/package.xml
+[3.155s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp

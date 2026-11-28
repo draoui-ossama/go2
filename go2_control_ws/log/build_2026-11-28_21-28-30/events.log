@@ -1,0 +1,106 @@
+[0.000000] (-) TimerEvent: {}
+[0.011730] (go2_control_cpp) JobQueued: {'identifier': 'go2_control_cpp', 'dependencies': OrderedDict()}
+[0.012822] (go2_control_cpp) JobStarted: {'identifier': 'go2_control_cpp'}
+[0.062879] (go2_control_cpp) JobProgress: {'identifier': 'go2_control_cpp', 'progress': 'cmake'}
+[0.066457] (go2_control_cpp) JobProgress: {'identifier': 'go2_control_cpp', 'progress': 'build'}
+[0.066903] (go2_control_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp', '--', '-j8', '-l8'], 'cwd': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/lyrical/lib', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'EGL_PLATFORM': 'wayland', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/lyrical/share', 'USER': 'ossama', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/gz_sim_vendor/share/gz:/opt/ros/lyrical/opt/gz_gui_vendor/share/gz:/opt/ros/lyrical/opt/gz_transport_vendor/share/gz:/opt/ros/lyrical/opt/sdformat_vendor/share/gz:/opt/ros/lyrical/opt/gz_rendering_vendor/share/gz:/opt/ros/lyrical/opt/gz_plugin_vendor/share/gz:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/lyrical/opt/gz_msgs_vendor/share/gz:/opt/ros/lyrical/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_sim_vendor/lib:/opt/ros/lyrical/opt/gz_sensors_vendor/lib:/opt/ros/lyrical/opt/gz_gui_vendor/lib:/opt/ros/lyrical/opt/gz_transport_vendor/lib:/opt/ros/lyrical/opt/zenoh_cpp_vendor/lib:/opt/ros/lyrical/opt/gz_physics_vendor/lib:/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_rendering_vendor/lib:/opt/ros/lyrical/opt/gz_plugin_vendor/lib:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/lib:/opt/ros/lyrical/opt/gz_msgs_vendor/lib:/opt/ros/lyrical/opt/gz_common_vendor/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/opt/ros/lyrical/opt/gz_ogre_next_vendor/lib:/opt/ros/lyrical/opt/gz_dartsim_vendor/lib:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/ossama', 'CHROME_DESKTOP': 'com.microsoft.VSCode.desktop', 'OLDPWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2', 'TERM_PROGRAM_VERSION': '1.146.0', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/com.microsoft.VSCode.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '4136', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '4615', 'BUNDLED_DEBUGPY_PATH': '/home/ossama/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '28675', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'ossama', 'MANAGERPIDFDID': '427', 'JOURNAL_STREAM': '10:32292', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ossama', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/lyrical/opt/gz_msgs_vendor/bin:/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/opt/gz_ogre_next_vendor/bin:/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ossama/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/ossama/.local/bin', 'INVOCATION_ID': 'c398782d0ab34fccbfff12ecde235e6a', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/ossama/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-6d175fa93a58bf63.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/ossama/.config/Code/User/workspaceStorage/5b3718c84fb3a4dc02a5967c259599be/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.8L1IZ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-ce4a80abd9.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/opt/ros/lyrical/opt/gz_sim_vendor/lib/python:/opt/ros/lyrical/opt/gz_transport_vendor/lib/python:/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/opt/ros/lyrical/opt/gz_msgs_vendor/lib/python:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[0.099637] (-) TimerEvent: {}
+[0.200983] (-) TimerEvent: {}
+[0.306581] (-) TimerEvent: {}
+[0.394183] (go2_control_cpp) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o\x1b[0m\n'}
+[0.406725] (-) TimerEvent: {}
+[0.507240] (-) TimerEvent: {}
+[0.608381] (-) TimerEvent: {}
+[0.710321] (-) TimerEvent: {}
+[0.812431] (-) TimerEvent: {}
+[0.912900] (-) TimerEvent: {}
+[1.014376] (-) TimerEvent: {}
+[1.115270] (-) TimerEvent: {}
+[1.218464] (-) TimerEvent: {}
+[1.319074] (-) TimerEvent: {}
+[1.421358] (-) TimerEvent: {}
+[1.523477] (-) TimerEvent: {}
+[1.625713] (-) TimerEvent: {}
+[1.728786] (-) TimerEvent: {}
+[1.830653] (-) TimerEvent: {}
+[1.932079] (-) TimerEvent: {}
+[2.035975] (-) TimerEvent: {}
+[2.142545] (-) TimerEvent: {}
+[2.246937] (-) TimerEvent: {}
+[2.350112] (-) TimerEvent: {}
+[2.450830] (-) TimerEvent: {}
+[2.551272] (-) TimerEvent: {}
+[2.652595] (-) TimerEvent: {}
+[2.754040] (-) TimerEvent: {}
+[2.856339] (-) TimerEvent: {}
+[2.957499] (-) TimerEvent: {}
+[3.058527] (-) TimerEvent: {}
+[3.159472] (-) TimerEvent: {}
+[3.260436] (-) TimerEvent: {}
+[3.363919] (-) TimerEvent: {}
+[3.464999] (-) TimerEvent: {}
+[3.567634] (-) TimerEvent: {}
+[3.669116] (-) TimerEvent: {}
+[3.770464] (-) TimerEvent: {}
+[3.873924] (-) TimerEvent: {}
+[3.977032] (-) TimerEvent: {}
+[4.080213] (-) TimerEvent: {}
+[4.183621] (-) TimerEvent: {}
+[4.285274] (-) TimerEvent: {}
+[4.387171] (-) TimerEvent: {}
+[4.494761] (-) TimerEvent: {}
+[4.596502] (-) TimerEvent: {}
+[4.698440] (-) TimerEvent: {}
+[4.799531] (-) TimerEvent: {}
+[4.901401] (-) TimerEvent: {}
+[5.004778] (-) TimerEvent: {}
+[5.105866] (-) TimerEvent: {}
+[5.206325] (-) TimerEvent: {}
+[5.307021] (-) TimerEvent: {}
+[5.409001] (-) TimerEvent: {}
+[5.513941] (-) TimerEvent: {}
+[5.616095] (-) TimerEvent: {}
+[5.725024] (-) TimerEvent: {}
+[5.827140] (-) TimerEvent: {}
+[5.932015] (-) TimerEvent: {}
+[6.045033] (-) TimerEvent: {}
+[6.145873] (-) TimerEvent: {}
+[6.249581] (-) TimerEvent: {}
+[6.352443] (-) TimerEvent: {}
+[6.453317] (-) TimerEvent: {}
+[6.555443] (-) TimerEvent: {}
+[6.656461] (-) TimerEvent: {}
+[6.757497] (-) TimerEvent: {}
+[6.860184] (-) TimerEvent: {}
+[6.960916] (-) TimerEvent: {}
+[7.061624] (-) TimerEvent: {}
+[7.164897] (-) TimerEvent: {}
+[7.267248] (-) TimerEvent: {}
+[7.372117] (-) TimerEvent: {}
+[7.474272] (-) TimerEvent: {}
+[7.575085] (-) TimerEvent: {}
+[7.678744] (-) TimerEvent: {}
+[7.781068] (-) TimerEvent: {}
+[7.882406] (-) TimerEvent: {}
+[7.983329] (-) TimerEvent: {}
+[8.084420] (-) TimerEvent: {}
+[8.186274] (-) TimerEvent: {}
+[8.287003] (-) TimerEvent: {}
+[8.389298] (-) TimerEvent: {}
+[8.490554] (-) TimerEvent: {}
+[8.591094] (-) TimerEvent: {}
+[8.691903] (-) TimerEvent: {}
+[8.793630] (-) TimerEvent: {}
+[8.895533] (-) TimerEvent: {}
+[8.995994] (-) TimerEvent: {}
+[9.096590] (-) TimerEvent: {}
+[9.197280] (-) TimerEvent: {}
+[9.297914] (-) TimerEvent: {}
+[9.356071] (go2_control_cpp) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/go2_controller.dir/build.make:79: CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o] Interrupt\n'}
+[9.359056] (go2_control_cpp) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/go2_controller.dir/all] Interrupt\n'}
+[9.362403] (go2_control_cpp) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Interrupt\n'}
+[9.398087] (-) TimerEvent: {}
+[9.417305] (go2_control_cpp) CommandEnded: {'returncode': -2}
+[9.487019] (go2_control_cpp) JobEnded: {'identifier': 'go2_control_cpp', 'rc': 'SIGINT'}
+[9.501705] (-) TimerEvent: {}
+[9.504837] (-) EventReactorShutdown: {}

@@ -3,6 +3,7 @@ go2_controller: \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o \
   CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o \
+  CMakeFiles/go2_controller.dir/src/readkey.cpp.o \
   /opt/ros/lyrical/lib/librclcpp.so \
   /opt/ros/lyrical/lib/liblibstatistics_collector.so \
   /opt/ros/lyrical/lib/librcl.so \
@@ -151,6 +152,8 @@ go2_controller: \
 /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
 
 CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o:
+
+CMakeFiles/go2_controller.dir/src/readkey.cpp.o:
 
 /opt/ros/lyrical/lib/librclcpp.so:
 

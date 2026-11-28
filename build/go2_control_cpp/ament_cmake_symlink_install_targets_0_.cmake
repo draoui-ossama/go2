@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/go2_control_cpp/go2_controller" "TARGETS" "go2_controller" "DESTINATION" "lib/go2_control_cpp")

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp" FILES "/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/build/go2_control_cpp/ament_cmake_environment_hooks/local_setup.fish" "DESTINATION" "share/go2_control_cpp")

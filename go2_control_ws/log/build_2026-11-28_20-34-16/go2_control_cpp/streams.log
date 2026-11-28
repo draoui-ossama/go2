@@ -1,0 +1,11 @@
+[0.082s] Invoking command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8
+[0.408s] [ 33%] [32mBuilding CXX object CMakeFiles/go2_controller.dir/src/go2_controller.cpp.o[0m
+[34.505s] [ 66%] [32mBuilding CXX object CMakeFiles/go2_controller.dir/src/readkey.cpp.o[0m
+[34.570s] [01m[K/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/src/go2_control_cpp/src/readkey.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Kreadkey.hpp: No such file or directory
+[34.571s]     1 | #include [01;31m[K<readkey.hpp>[m[K
+[34.573s]       |          [01;31m[K^~~~~~~~~~~~~[m[K
+[34.576s] compilation terminated.
+[34.578s] gmake[2]: *** [CMakeFiles/go2_controller.dir/build.make:93: CMakeFiles/go2_controller.dir/src/readkey.cpp.o] Error 1
+[34.580s] gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/go2_controller.dir/all] Error 2
+[34.582s] gmake: *** [Makefile:146: all] Error 2
+[34.593s] Invoked command in '/home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ossama/Desktop/ROBOTICS/unitree/unitree_go2_ros2/go2_control_ws/build/go2_control_cpp -- -j8 -l8
