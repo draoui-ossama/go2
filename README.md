@@ -1,251 +1,171 @@
-# Unitree Go2 ROS2
+# Unitree Go2 – ROS 2 Simulation (Gazebo + RViz + Lidar)
+
+![ROS 2](https://img.shields.io/badge/ROS_2-Gazebo_Sim-22314E?logo=ros&logoColor=white)
+![Robot](https://img.shields.io/badge/Robot-Unitree_Go2-ff5a1f)
+![Status](https://img.shields.io/badge/status-work_in_progress-yellow)
+
+Simulation of the **Unitree Go2** quadruped robot in a **Gazebo Sim** warehouse, controlled through **ROS 2** and monitored in **RViz** with a live **Lidar point cloud**.
+
+Personal robotics project, started in September 2026 and still under active development.
 
 <p align="center">
-  <img src="https://oss-global-cdn.unitree.com/static/c487f93e06954100a44fac4442b94d94_288x238.png" alt="Unitree Go2" />
+  <img src="images/sim-gazebo-rviz-split.png" alt="Gazebo warehouse on the left, RViz Lidar point cloud on the right" width="100%">
 </p>
 
-## Overview
+<!-- Demo video: add the link to your LinkedIn post here -->
 
-This package provides a complete ROS 2 Jazzy integration for the Unitree Go2 quadrupedal robot using the CHAMP controller framework. It includes custom configuration packages and robot description models specifically adapted for ROS 2, enabling simulation, control, and autonomous operation capabilities.
+---
 
-## About Unitree Go2
+## Table of contents
 
-The Go2 is a quadrupedal robot manufactured by Unitree Robotics, designed for both research and commercial applications. It features powerful actuators, advanced sensor integration, and a robust mechanical design capable of navigating various terrains.
+1. [Features](#features)
+2. [Screenshots](#screenshots)
+3. [The robot](#the-robot)
+4. [Architecture](#architecture)
+5. [Getting started](#getting-started)
+6. [Controlling the robot](#controlling-the-robot)
+7. [Roadmap](#roadmap)
+8. [Author](#author)
 
-## About CHAMP Controller
-
-CHAMP (Coupled Hybrid Automata for Mobile Platforms) is an open-source development framework designed for quadrupedal robots. It provides a hierarchical control system that combines pattern modulation and impedance control techniques for efficient locomotion.
-
-![CHAMP Controller](https://raw.githubusercontent.com/chvmp/champ/master/docs/images/robots.gif)
+---
 
 ## Features
 
-- ✅ Complete ROS 2 Jazzy integration
-- ✅ URDF model adapted to ROS 2 control framework
-- ✅ Gazebo Harmonic simulation support
-- ✅ Teleoperation using keyboard
-- ✅ RVIZ visualization
-- ✅ Integrated gait control and configuration
-- ✅ Simulated sensors (in progress):
-  - ✅ IMU
-  - ✅ 2D LiDAR (Hokuyo)
-  - ✅ 3D LiDAR (Velodyne)
-  - ✅ 3D LiDAR (4D Lidar L1) (need some imporvments)
-  - ✅ Mono Camera
-  - ✅ Depth Camera (RealSense D455)
-  - ✅ GPS (NavSat — simulates standard u-blox, ~0.5 m horizontal accuracy)
-- ✅ Point cloud visualization in RVIZ
-- ✅ Multiple sensor configurations available
-- ❌ Full SLAM functionality (Coming soon)
-- ❌ Navigation 2 integration (Coming soon)
+- Unitree Go2 model spawned in Gazebo Sim, in a simple test world and in a realistic **warehouse** (shelves, pallets, pallet jack, mezzanine).
+- **Lidar** published as `sensor_msgs/PointCloud2` on `/unitree_lidar/points` and displayed live in RViz.
+- **Depth camera** (D455-style) streams: RGB image (`/rgb_image`), depth image and point cloud.
+- **C++ controller** (`go2_controller`) driven by velocity commands (`lx` for forward speed, `az` for yaw rate).
+- Dedicated RViz configuration showing the robot model, grid, camera image and point clouds side by side with Gazebo.
+- Lidar-based **obstacle avoidance**, **inverse kinematics** and **SLAM + Nav2 localization** (in progress, see [Roadmap](#roadmap)).
 
-## System Requirements
+---
 
-- Ubuntu 24.04
-- ROS 2 Jazzy
-- Gazebo Sim Harmonic
+## Screenshots
 
-## Installation
+### Warehouse world
 
-### 1. Install ROS 2 Dependencies
+<table>
+  <tr>
+    <td width="50%"><img src="images/world-warehouse-overview.png" alt="Warehouse overview in Gazebo"><br><sub>Warehouse overview, with the Go2 in the middle of the floor</sub></td>
+    <td width="50%"><img src="images/go2-in-warehouse.png" alt="Go2 walking past a pallet jack"><br><sub>Go2 walking past a pallet jack</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/go2-closeup-warehouse.png" alt="Close-up of the Go2 in the warehouse"><br><sub>Close-up of the Go2 model</sub></td>
+    <td width="50%"><img src="images/go2-closeup-selected.png" alt="Go2 selected in Gazebo with its bounding box"><br><sub>Go2 selected in Gazebo (bounding box)</sub></td>
+  </tr>
+</table>
 
-```bash
-sudo apt update
-sudo apt install ros-jazzy-gazebo-ros2-control
-sudo apt install ros-jazzy-xacro
-sudo apt install ros-jazzy-robot-localization
-sudo apt install ros-jazzy-ros2-controllers
-sudo apt install ros-jazzy-ros2-control
-sudo apt install ros-jazzy-velodyne
-sudo apt install ros-jazzy-velodyne-description
+### Lidar in RViz
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/rviz-robot-model.png" alt="Go2 robot model in RViz"><br><sub>Robot model in RViz, point cloud displays disabled</sub></td>
+    <td width="50%"><img src="images/rviz-lidar-pointcloud.png" alt="Lidar point cloud around the Go2 in RViz"><br><sub>Lidar point cloud from <code>/unitree_lidar/points</code></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/sim-lidar-live.png" alt="Gazebo and RViz side by side, Lidar streaming"><br><sub>Gazebo and RViz side by side, live Lidar scan</sub></td>
+    <td width="50%"><img src="images/sim-lidar-scan.png" alt="Lidar scan while the robot moves through the warehouse"><br><sub>Lidar scan while the robot moves</sub></td>
+  </tr>
+</table>
+
+### Early test world (primitives and camera feed)
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/early-test-world.png" alt="Go2 in an empty Gazebo world with a green box"><br><sub>First test world with simple primitives</sub></td>
+    <td width="50%"><img src="images/early-test-camera-lidar.png" alt="RViz with Lidar rings and camera image next to Gazebo"><br><sub>RGB camera display and Lidar rings</sub></td>
+  </tr>
+</table>
+
+---
+
+## The robot
+
+The Go2 carries a **Unitree 4D LiDAR L1** in its head and a front camera, which are the sensors the simulation reproduces.
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/go2-hardware-side.png" alt="Go2 side view with labelled parts"></td>
+    <td width="50%"><img src="images/go2-hardware-front.png" alt="Go2 three-quarter view with labelled parts"></td>
+  </tr>
+</table>
+
+<sub>Hardware diagrams: Unitree Go2 documentation. All rights belong to Unitree Robotics.</sub>
+
+---
+
+## Architecture
+
+```mermaid
+flowchart LR
+    CTRL["go2_controller (C++)<br/>velocity commands lx / az"] --> GZ
+    GZ["Gazebo Sim<br/>Go2 model + warehouse world"] -->|"/unitree_lidar/points"| RV
+    GZ -->|"/rgb_image, depth"| RV
+    RV["RViz<br/>robot model, point clouds, camera"]
 ```
 
-### 2. Clone and Install CHAMP Controller and Go2 Simulation Packages
+---
+
+## Getting started
+
+> Replace the placeholders in `<...>` with the exact package, launch file and executable names of your workspace.
+
+### Prerequisites
+
+- Ubuntu with a ROS 2 distribution installed (`<ros2-distro>`)
+- Gazebo Sim and the ROS 2 / Gazebo bridge
+- `colcon` and `rosdep`
+
+### Build
 
 ```bash
-cd ~/ros2_ws/src
-git clone https://github.com/khaledgabr77/unitree_go2_ros2
-```
+git clone <repository-url>
+cd <repository>/go2_control_ws
 
-### 3. Install Dependencies
-
-```bash
-cd ~/ros2_ws
-rosdep update
 rosdep install --from-paths src --ignore-src -r -y
-```
-
-### 4. Build the Workspace
-
-```bash
-cd ~/ros2_ws
-colcon build
+colcon build --symlink-install
 source install/setup.bash
 ```
 
-## Usage
-
-### Gazebo Simulation
-
-Launch the Gazebo simulation:
+### Run
 
 ```bash
-ros2 launch unitree_go2_sim unitree_go2_launch.py
+# Terminal 1 - Gazebo + RViz
+ros2 launch <simulation_package> <simulation_launch_file>
+
+# Terminal 2 - controller
+ros2 run <controller_package> go2_controller
 ```
 
-![Unitree Go2 Simulation](docs/unitree_go2_sim.png)
+---
 
-#### Joint command interface
+## Controlling the robot
 
-The joints are driven through `ros2_control`. By default the effort
-interface is used, matching `joint_group_effort_controller` in
-`unitree_go2_sim/config/ros_control/ros_control.yaml`. If needed,
-can be changed to position interface with:
+The controller reads velocity commands and applies them to the robot:
 
-```bash
-ros2 launch unitree_go2_sim unitree_go2_launch.py command_interface:=position
-```
+| Command | Meaning | Example |
+|---------|---------|---------|
+| `lx`    | Linear speed along x (forward / backward), in m/s | `lx 0.3` |
+| `az`    | Angular speed around z (yaw), in rad/s | `az -0.3` |
 
-Remember to switch the spawned controller in `ros_control.yaml` to a
-position controller as well, otherwise the controller manager will fail to
-claim the joints.
+Send `lx 0` and `az 0` to stop the robot.
 
-#### Leaving sensors out
+---
 
-All sensors are mounted by default. Each one can be left out of the robot
-description, which is useful when running headless or on a machine that
-struggles with the point cloud sensors:
+## Roadmap
 
-| Argument | Sensor |
-|----------|--------|
-| `disable_camera` | mono RGB camera |
-| `disable_d455` | RealSense D455 RGBD camera |
-| `disable_lidar_l1` | 4D Lidar L1 |
-| `disable_velodyne_lidar` | Velodyne VLP-16 |
+- [x] Go2 model in Gazebo Sim, simple world and warehouse world
+- [x] Lidar point cloud in RViz
+- [x] Camera streams (RGB and depth)
+- [x] C++ velocity controller
+- [ ] Lidar-based obstacle avoidance
+- [ ] Inverse kinematics for gait and leg control
+- [ ] SLAM and Nav2 localization
 
-```bash
-ros2 launch unitree_go2_sim unitree_go2_launch.py \
-    disable_velodyne_lidar:=true disable_d455:=true
-```
+---
 
-[Watch Demo on YouTube](https://youtu.be/NUu7TaZhaQM)
+## Author
 
-### RVIZ Visualization
+**Ossama Draoui**, final-year engineering student at ENIB (Brest), focused on embedded systems, robotics and deep learning.
 
-The package now includes both `Velodyne 3D LiDAR` and `4D Lidar L1` sensors. You can visualize the point cloud data in RVIZ:
-
-Launch Gazebo with RVIZ:
-
-```bash
-ros2 launch unitree_go2_sim unitree_go2_launch.py rviz:=true
-```
-
-![RVIZ Visualization](docs/unitree_go2_vis.png)
-
-**Velodyne Lidar and 4D Lidar L1**
-
-![Velodyne Lidar and 4D Lidar L1](docs/1.png)
-
-**Velodyne Lidar Beams**
-
-![Velodyne Lidar Beams](docs/2.png)
-
-**4D Lidar L1 Beams**
-
-![4D Lidar L1 Beams](docs/3.png)
-
-**Velodyne Lidar and 4D Lidar L1 Beams**
-
-![Velodyne Lidar and 4D Lidar L1 Beams](docs/4.png)
-
-**Mono Camera**
-
-![Mono Camera](docs/camera.png)
-
-### Teleoperation
-
-Control the robot using keyboard:
-
-```bash
-ros2 run teleop_twist_keyboard teleop_twist_keyboard
-```
-
-### GPS Simulation
-
-The robot includes a simulated GPS (NavSat) sensor mounted on top of the trunk, publishing at 10 Hz on `/gps/fix` as `sensor_msgs/msg/NavSatFix`.
-
-The sensor models standard u-blox-level accuracy:
-
-| Axis | Noise (std dev) | Equivalent variance |
-|------|----------------|---------------------|
-| Horizontal (lat/lon) | 0.5 m | 0.25 m² |
-| Vertical (altitude) | 0.8 m | 0.64 m² |
-
-**Verify it is working:**
-
-```bash
-ros2 topic echo /gps/fix
-```
-
-**Setting the geographic origin:**
-
-The world's GPS origin is defined in `unitree_go2_description/worlds/default.sdf` under `<spherical_coordinates>`. Edit `latitude_deg`, `longitude_deg`, and `elevation` to match your actual test site before running navigation experiments:
-
-```xml
-<spherical_coordinates>
-  <surface_model>EARTH_WGS84</surface_model>
-  <world_frame_orientation>ENU</world_frame_orientation>
-  <latitude_deg>YOUR_LAT</latitude_deg>
-  <longitude_deg>YOUR_LON</longitude_deg>
-  <elevation>YOUR_ALT_METERS</elevation>
-  <heading_deg>0</heading_deg>
-</spherical_coordinates>
-```
-
-> **Note:** The `position_covariance` field in the bridged message will be all-zeros (`COVARIANCE_TYPE_UNKNOWN`) because the Gazebo→ROS bridge does not carry covariance. When integrating with `robot_localization`, set the covariance override in your EKF config or add a relay node that stamps diagonal covariance values matching the noise above.
-
-## Tuning Gait Parameters
-
-The gait configuration for the robot is found in `unitree_go2_sim/config/gait/gait.yaml`. You can modify the following parameters:
-
-| Parameter | Description |
-|-----------|-------------|
-| Knee Orientation | How the knees should be bent (.>> .>< .<< .<>) |
-| Max Linear Velocity X | Maximum forward/reverse speed (m/s) |
-| Max Linear Velocity Y | Maximum sideways speed (m/s) |
-| Max Angular Velocity Z | Maximum rotational speed (rad/s) |
-| Stance Duration | How long each leg spends on the ground while walking |
-| Leg Swing Height | Trajectory height during swing phase (m) |
-| Leg Stance Height | Trajectory depth during stance phase (m) |
-| Robot Walking Height | Distance from hip to ground while walking (m) |
-| CoM X Translation | Offset to compensate for weight distribution |
-| Odometry Scaler | Multiplier to calculated velocities for dead reckoning |
-
-![Velodyne Lidar and 4D Lidar L1](docs/image.png)
-
-## Project Structure
-
-- `champ/`: Core controllers and state estimation for CHAMP
-- `unitree_go2_description/`: URDF models, meshes, and world files
-- `unitree_go2_sim/`: Simulation launch files and configuration
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'feat: Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## Acknowledgements
-
-This project builds upon and incorporates work from the following projects:
-
-* [Unitree Robotics](https://github.com/unitreerobotics/unitree_ros) - For the Go2 robot description (URDF model)
-* [CHAMP](https://github.com/chvmp/champ) - For the quadruped controller framework
-* [CHAMP Robots](https://github.com/chvmp/robots) - For robot configurations and setup examples
-* [unitree-go2-ros2](https://github.com/anujjain-dev/unitree-go2-ros2) - ROS 2 package with gazebo classic
-
-## License
+[LinkedIn](https://www.linkedin.com/in/ossama-draoui)
